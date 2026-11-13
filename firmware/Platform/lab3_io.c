@@ -2,9 +2,14 @@
 #include "main.h"
 #include "timer_extend.h"
 #include <stdarg.h>
+#ifdef BT_RTOS
+#include "bt_rtos.h"
+#endif
 
 extern UART_HandleTypeDef huart2;
+#ifndef BT_RTOS
 static timer_extend clock_state;
+#endif
 static const uint32_t paint_word=0x3b2e177du;
 extern uint32_t _estack, _Min_Stack_Size;
 
@@ -19,6 +24,7 @@ unsigned perf_stack(void) {
   return (unsigned)((uintptr_t)&_estack-(uintptr_t)p);
 }
 void perf_start(void) {
+#ifndef BT_RTOS
   RCC->APBENR1 |= RCC_APBENR1_TIM3EN;
   TIM3->PSC=SystemCoreClock/1000000u-1u;
   TIM3->ARR=65535;
@@ -27,21 +33,33 @@ void perf_start(void) {
   TIM3->DIER=0;
   TIM3->CR1=TIM_CR1_CEN;
   clock_state=(timer_extend){.tick=HAL_GetTick(),.count=(uint16_t)TIM3->CNT};
+#endif
 }
 uint32_t perf_us(void) {
+#ifdef BT_RTOS
+  /* Reuse the documented model limit for shared mutable timer extensions.
+   * One atomic HAL read; fine OS timing comes from independent native VCD.
+   * Keep the public unit microseconds, explicitly quantised to 1000 us. */
+  return HAL_GetTick()*1000u;
+#else
   uint32_t primask=__get_PRIMASK();
   __disable_irq();
   uint32_t tick=HAL_GetTick();
   uint32_t elapsed=timer_advance(&clock_state,tick,(uint16_t)TIM3->CNT);
   __set_PRIMASK(primask);
   return elapsed;
+#endif
 }
 uint32_t perf_wraps(void) {
+#ifdef BT_RTOS
+  return 0; /* No TIM3 extension is active; never invent observed wraps. */
+#else
   uint32_t primask=__get_PRIMASK();
   __disable_irq();
   uint32_t wraps=clock_state.wraps;
   __set_PRIMASK(primask);
   return wraps;
+#endif
 }
 
 static char *number(char *p, const char *limit, uint32_t x, unsigned base) {
@@ -73,5 +91,8 @@ void bt_log(const char *format, ...) {
   }
   va_end(args);
   *p++='\r'; *p++='\n';
+#ifdef BT_RTOS
+  if (bt_rtos_tx(out,(unsigned)(p-out))) return;
+#endif
   (void)HAL_UART_Transmit(&huart2,(uint8_t *)out,(uint16_t)(p-out),50);
 }

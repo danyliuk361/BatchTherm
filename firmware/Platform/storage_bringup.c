@@ -2,6 +2,14 @@
 #include "main.h"
 #include "sdcard.h"
 #include "sd_stream.h"
+#ifdef BT_RTOS
+#include "bt_rtos.h"
+#define STORAGE_LOCK() taskENTER_CRITICAL()
+#define STORAGE_UNLOCK() taskEXIT_CRITICAL()
+#else
+#define STORAGE_LOCK() ((void)0)
+#define STORAGE_UNLOCK() ((void)0)
+#endif
 static sd_card card;
 static uint8_t sector_buffer[512];
 static void pause_spi(void) {
@@ -37,26 +45,32 @@ enum { QSIZE=12 };
 typedef enum { NONE, SCAN, APPEND, EXPORT } storage_operation;
 static sd_stream transfer_job;
 static journal_record queue[QSIZE], last;
-static unsigned committed, pending, front, export_next, export_end;
-static bool scanning, failed, recovering;
+static volatile unsigned committed, pending, front, export_next, export_end;
+static volatile bool scanning, failed, recovering;
 static storage_operation operation;
 static uint32_t began;
 
 bool storage_fault(void) { return failed; }
 unsigned storage_count(void) { return committed; }
-unsigned storage_space(void) { return JOURNAL_CAPACITY-committed-pending; }
+unsigned storage_space(void) {
+  STORAGE_LOCK();unsigned space=JOURNAL_CAPACITY-committed-pending;STORAGE_UNLOCK();return space;
+}
 bool storage_ready(void) { return card.ready && !scanning && !recovering && !failed; }
 bool storage_push(journal_record r) {
+  STORAGE_LOCK();
   if (failed || !card.ready || !storage_space() || pending==QSIZE)
-    return false;
+    { STORAGE_UNLOCK();return false; }
   r.sequence=committed+pending+1;
   queue[(front+pending)%QSIZE]=r;
   ++pending;
+  STORAGE_UNLOCK();
   return true;
 }
 bool storage_export(void) {
-  if (!storage_ready() || export_next<export_end) return false;
+  STORAGE_LOCK();
+  if (!storage_ready() || export_next<export_end) { STORAGE_UNLOCK();return false; }
   export_next=0; export_end=committed;
+  STORAGE_UNLOCK();
   bt_log("EXPORT begin=%u",export_end);
   if (!export_end) bt_log("EXPORT end=0");
   return true;
@@ -108,7 +122,9 @@ bool storage_poll(void) {
     }
     if (completed==APPEND) {
       last=queue[front];
+      STORAGE_LOCK();
       front=(front+1)%QSIZE; --pending; ++committed;
+      STORAGE_UNLOCK();
       bt_log("COMMIT seq=%u id=%u phase=%u why=%u t=%u elapsed_us=%u",
              (unsigned)last.sequence,(unsigned)last.id,last.state,last.why,
              HAL_GetTick(),(unsigned)(perf_us()-began));

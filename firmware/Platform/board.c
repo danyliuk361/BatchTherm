@@ -5,6 +5,18 @@
 #include "lab3_io.h"
 #include <stdlib.h>
 #include <string.h>
+#ifdef BT_RTOS
+#include "bt_rtos.h"
+typedef struct { bt_result result; int16_t dc; uint16_t ut; uint32_t time; } ambient_frame;
+static StaticQueue_t ambient_queue_control, durable_queue_control;
+static uint8_t ambient_queue_bytes[sizeof(ambient_frame)], durable_queue_bytes[4*sizeof(journal_record)];
+static QueueHandle_t ambient_queue, durable_queue;
+static volatile uint8_t desired_address=0x77;
+static volatile bool lid_trip, lid_changed;
+static volatile uint32_t lid_trip_us;
+static uint32_t reaction_origin_us;
+static void notify_control(void) { if (bt_control_handle) xTaskNotifyGive(bt_control_handle); }
+#endif
 #ifndef BT_BUILD
 #define BT_BUILD "development"
 #endif
@@ -40,15 +52,25 @@ typedef struct { uint32_t n, min, max, sum; } metric;
 static metric metrics[METRIC_COUNT];
 
 static void metric_add(enum metric_id id, uint32_t value) {
+#ifdef BT_RTOS
+  taskENTER_CRITICAL();
+#endif
   metric *m=&metrics[id];
   if (!m->n || value<m->min) m->min=value;
   if (value>m->max) m->max=value;
   ++m->n; m->sum+=value;
+#ifdef BT_RTOS
+  taskEXIT_CRITICAL();
+#endif
 }
 static void busy(enum metric_id id,uint32_t begin) {
   uint32_t elapsed=perf_us()-begin;
   metric_add(id,elapsed);
+#ifdef BT_RTOS
+  taskENTER_CRITICAL();busy_us+=elapsed;taskEXIT_CRITICAL();
+#else
   busy_us+=elapsed;
+#endif
 }
 static bool release(uint32_t *due, uint32_t period, uint32_t *miss, uint32_t *prev,enum metric_id metric_id) {
   uint32_t now=HAL_GetTick();
@@ -81,6 +103,9 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *handle) {
     rx_head=next;
   }
   receive_next();
+#ifdef BT_RTOS
+  bt_rtos_rx_notify();
+#endif
 }
 void HAL_UART_ErrorCallback(UART_HandleTypeDef *handle) {
   if (handle==&huart2) {
@@ -196,7 +221,11 @@ static bt_result write_reg(void *ctx, uint8_t addr, uint8_t reg,
 }
 static void wait_ms(void *ctx, uint32_t ms) {
   (void)ctx;
+#ifdef BT_RTOS
+  vTaskDelay(bt_ticks(ms));
+#else
   HAL_Delay(ms);
+#endif
 }
 static void adc_init(void) {
   __HAL_RCC_ADC_CLK_ENABLE();
@@ -277,13 +306,17 @@ static void interrupt_batch(reason why) {
   if (!batch_interrupt(&current,why,HAL_GetTick())) return;
   if (why==LID_OPEN) {
     signal_phase();
+#ifdef BT_RTOS
+    uint32_t latency=perf_us()-reaction_origin_us;
+#else
     uint32_t latency=perf_us()-raw_seen_us;
+#endif
     metric_add(LID_LAT,latency);
     bt_log("REACT id=%u t=%u latency_us=%u",(unsigned)current.id,(unsigned)HAL_GetTick(),(unsigned)latency);
   }
   transition();
 }
-void storage_durable(const journal_record *record) {
+static void durable_apply(const journal_record *record) {
   if (record->state==RAMP && record->why==NORMAL)
     bt_log("ACK cmd=start id=%u seq=%u",(unsigned)record->id,(unsigned)record->sequence);
   if (record->why==ABORTED) {
@@ -296,6 +329,14 @@ void storage_durable(const journal_record *record) {
     current.profile=record->profile; current.held=record->held;
     bt_log("RECOVERY id=%u phase=%u why=%u",(unsigned)current.id,current.state,current.why);
   }
+}
+void storage_durable(const journal_record *record) {
+#ifdef BT_RTOS
+  configASSERT(xQueueSend(durable_queue,record,bt_ticks(50))==pdTRUE);
+  notify_control();
+#else
+  durable_apply(record);
+#endif
 }
 static void ambient_read(void) {
   bt_result prev=ambient_result;
@@ -313,9 +354,20 @@ static void lid_read(void) {
   if (!raw_known || closed!=raw_closed) { raw_known=true; raw_closed=closed; raw_seen_us=perf_us(); }
   bool known=lid.known, previous=lid.closed;
   lid_observe(&lid,closed,now);
-  if (lid.known && !lid.closed) interrupt_batch(LID_OPEN);
+  if (lid.known && !lid.closed) {
+#ifdef BT_RTOS
+    if (!lid_trip) lid_trip_us=raw_seen_us;
+    lid_trip=true;notify_control();
+#else
+    interrupt_batch(LID_OPEN);
+#endif
+  }
   if (lid.known && (!known || lid.closed!=previous))
+#ifdef BT_RTOS
+    { lid_changed=true;notify_control(); }
+#else
     bt_log("LID t=%u us=%u closed=%u",(unsigned)now,(unsigned)perf_us(),lid.closed);
+#endif
 }
 static void sample_task(void) {
   sample_read(); ++adc_count;
@@ -329,6 +381,9 @@ static void heartbeat(void) {
     (unsigned)HAL_GetTick(),(unsigned)perf_us(),(unsigned)++beats,current.state,current.why,
     sample.filtered,sample.valid,ambient_dc,ambient_valid(HAL_GetTick()),lid.known&&lid.closed,
     storage_count(),(unsigned)rx_overflow,(unsigned)rx_errors,(unsigned)rx_rearm,(unsigned)perf_wraps());
+#ifdef BT_RTOS
+  if (beats%60u==0) bt_rtos_heap();
+#endif
 }
 static void stats(void) {
   static const char *const names[]={"loop","lid","ntc","bmp","rx","sd","heart","adc_gate","lid_period",
@@ -344,6 +399,9 @@ static void stats(void) {
   bt_log("COUNTS adc=%u bmp=%u errors=%u cmd=%u rejected=%u rx_overflow=%u rx_errors=%u rx_rearm=%u",
     (unsigned)adc_count,(unsigned)bmp_count,(unsigned)error_count,(unsigned)commands,(unsigned)rejected,
     (unsigned)rx_overflow,(unsigned)rx_errors,(unsigned)rx_rearm);
+#ifdef BT_RTOS
+  bt_rtos_stats();
+#endif
 }
 static void deny(const char *cmd,const char *why) {
   ++rejected; bt_log("ERR cmd=%s why=%s t=%u",cmd,why,(unsigned)HAL_GetTick());
@@ -395,14 +453,23 @@ static void command(uint32_t lf) {
   } else if (!strcmp(line,"export")) {
     if (!storage_export()) deny("export","BUSY_OR_SD");
   } else if (!strcmp(line,"nack") || !strcmp(line,"recover")) {
+#ifdef BT_RTOS
+    desired_address=line[0]=='n'?0x76:0x77;
+    ambient_result=BT_CAL;
+    bt_log("FAULT addr=%x t=%u",desired_address,(unsigned)now);
+#else
     ambient.address=line[0]=='n'?0x76:0x77;
     ambient.ready=false; due_bmp=now;
     bt_log("FAULT addr=%x t=%u",ambient.address,(unsigned)now);
+#endif
   } else if (!strcmp(line,"measure")) {
     memset(metrics,0,sizeof(metrics));
     busy_us=miss_lid=miss_sample=miss_bmp=0;
     previous_loop=previous_lid=previous_sample=previous_bmp=0;
     window_begin=perf_us();
+#ifdef BT_RTOS
+    bt_rtos_window();
+#endif
     bt_log("WINDOW t=%u us=%u stack=%u alloc_attempts=%u",(unsigned)HAL_GetTick(),
            (unsigned)window_begin,perf_stack(),(unsigned)heap_attempts);
   } else if (!strcmp(line,"stats")) stats();
@@ -456,13 +523,108 @@ void sensor_bringup(void) {
   scl(1); sda(1);
   ambient.bus=(bt_bus){NULL,read_reg,write_reg,wait_ms};
   ambient.address=0x77;
+#ifdef BT_RTOS
+  bt_log("BOOT product=BatchTherm lab=4 build=%s core=%u units=dC",BT_BUILD,(unsigned)SystemCoreClock);
+#else
   bt_log("BOOT product=BatchTherm lab=3 build=%s core=%u units=dC",BT_BUILD,(unsigned)SystemCoreClock);
+#endif
   uint32_t now=HAL_GetTick();
   due_lid=due_sample=due_bmp=now;
   due_beat=now+1000;
+#ifndef BT_RTOS
   storage_init();
+#else
+  /* Finish HAL startup and the synchronous BOOT line before creating kernel
+   * objects: ARM_CM0 intentionally keeps interrupts masked until scheduler. */
+  bt_rtos_prepare();
+  ambient_queue=xQueueCreateStatic(1,sizeof(ambient_frame),ambient_queue_bytes,&ambient_queue_control);
+  durable_queue=xQueueCreateStatic(4,sizeof(journal_record),durable_queue_bytes,&durable_queue_control);
+  configASSERT(ambient_queue && durable_queue);
+#endif
 }
+#ifdef BT_RTOS
+static void lid_thread(void *arg) {
+  (void)arg;TickType_t last=xTaskGetTickCount();
+  for (;;) {
+    if (release(&due_lid,5,&miss_lid,&previous_lid,LID_PERIOD)) {
+      uint32_t t=perf_us();lid_read();busy(LID_TASK,t);
+    }
+    xTaskDelayUntil(&last,bt_ticks(5));
+  }
+}
+static void bmp_thread(void *arg) {
+  (void)arg;TickType_t last=xTaskGetTickCount();
+  for (;;) {
+    if (release(&due_bmp,200,&miss_bmp,&previous_bmp,BMP_PERIOD)) {
+      uint32_t t=perf_us();
+      if (ambient.address!=desired_address) { ambient.address=desired_address;ambient.ready=false; }
+      ambient_frame f={0};
+      f.result=ambient.ready?BT_OK:bmp180_open(&ambient);
+      if (f.result==BT_OK) f.result=bmp180_measure(&ambient,&f.dc,&f.ut);
+      f.time=HAL_GetTick();
+      if (f.result!=BT_OK) ambient.ready=false;
+      xQueueOverwrite(ambient_queue,&f);notify_control();busy(BMP_TASK,t);
+    }
+    xTaskDelayUntil(&last,bt_ticks(200));
+  }
+}
+static void sd_thread(void *arg) {
+  (void)arg;storage_init();
+  for (;;) {
+    uint32_t t=perf_us();
+    if (storage_poll()) { busy(SD_TASK,t);taskYIELD(); }
+    else vTaskDelay(bt_ticks(1));
+  }
+}
+static void control_thread(void *arg) {
+  (void)arg;
+  bt_rtos_heap();
+  for (;;) {
+    uint32_t start=perf_us();
+    if (previous_loop) metric_add(LOOP,start-previous_loop);
+    previous_loop=start;
+    if (lid_trip) {
+      taskENTER_CRITICAL();uint32_t trip=lid_trip_us;lid_trip=false;taskEXIT_CRITICAL();
+      if (batch_active(&current)) { reaction_origin_us=trip;interrupt_batch(LID_OPEN); }
+    }
+    if (lid_changed) {
+      taskENTER_CRITICAL();bool closed=lid.closed;lid_changed=false;taskEXIT_CRITICAL();
+      bt_log("LID t=%u us=%u closed=%u",(unsigned)HAL_GetTick(),(unsigned)perf_us(),closed);
+    }
+    ambient_frame f;
+    if (xQueueReceive(ambient_queue,&f,0)==pdTRUE) {
+      bt_result prev=ambient_result;ambient_result=f.result;ambient_dc=f.dc;ut=f.ut;++bmp_count;
+      if (f.result==BT_OK) ambient_time=f.time;
+      else { ++error_count;interrupt_batch(AMBIENT_BAD); }
+      if (prev!=f.result) bt_log("BMP t=%u result=%u temp=%d ut=%u addr=%x",(unsigned)f.time,f.result,f.dc,f.ut,desired_address);
+    }
+    journal_record record;
+    while(xQueueReceive(durable_queue,&record,0)==pdTRUE) durable_apply(&record);
+    if (release(&due_sample,100,&miss_sample,&previous_sample,SAMPLE_PERIOD)) {
+      start=perf_us();sample_task();busy(NTC_TASK,start);
+    }
+    uint32_t now=HAL_GetTick();
+    if (batch_deadline(&current,now)) transition();
+    if (storage_fault()) interrupt_batch(STORAGE_BAD);
+    if (!first_frame && lid.known && sample.valid && ambient_valid(now)) {
+      first_frame=true;bt_log("FIRST t=%u us=%u n=%d a=%d",(unsigned)now,(unsigned)perf_us(),sample.filtered,ambient_dc);
+    }
+    start=perf_us();if (serial_poll()) busy(RX_TASK,start);
+    if ((int32_t)(now-due_beat)>=0) { due_beat+=1000;start=perf_us();heartbeat();busy(HEART_TASK,start); }
+    /* A burst may have more than one 32-byte parser budget. Never sleep with
+     * unread bytes; an ISR notification is a hint, the ring is the predicate. */
+    if (rx_tail==rx_head) ulTaskNotifyTake(pdTRUE,bt_ticks(1));
+  }
+}
+#endif
 void sensor_poll(void) {
+#ifdef BT_RTOS
+#if BT_DIAG
+  bt_bench_start();
+#else
+  bt_rtos_launch(lid_thread,control_thread,bmp_thread,sd_thread);
+#endif
+#else
   uint32_t start=perf_us();
   if (previous_loop) metric_add(LOOP,start-previous_loop);
   previous_loop=start;
@@ -483,4 +645,5 @@ void sensor_poll(void) {
     start=perf_us(); heartbeat(); busy(HEART_TASK,start);
   }
   /* Wokwi C031 stalled at WFI in the capability probe. Keep a polling loop. */
+#endif
 }

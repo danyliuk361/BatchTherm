@@ -20,6 +20,9 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "stm32c0xx_it.h"
+#ifdef BT_RTOS
+#include "bt_rtos.h"
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -81,6 +84,13 @@ void NMI_Handler(void)
 /**
   * @brief This function handles Hard fault interrupt.
   */
+#ifdef BT_RTOS
+/* Preserve EXC_RETURN before a C prologue changes LR. ARMv6-M instructions. */
+__attribute__((naked)) void HardFault_Handler(void)
+{
+  __asm volatile("mov r0, lr\nmovs r1, #4\ntst r0, r1\nbeq 1f\nmrs r0, psp\nb bt_fault_regs\n1: mrs r0, msp\nb bt_fault_regs");
+}
+#else
 void HardFault_Handler(void)
 {
   /* USER CODE BEGIN HardFault_IRQn 0 */
@@ -92,10 +102,12 @@ void HardFault_Handler(void)
     /* USER CODE END W1_HardFault_IRQn 0 */
   }
 }
+#endif
 
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef BT_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -118,6 +130,7 @@ void PendSV_Handler(void)
 
   /* USER CODE END PendSV_IRQn 1 */
 }
+#endif
 
 /**
   * @brief This function handles System tick timer.
@@ -128,6 +141,10 @@ void SysTick_Handler(void)
 
   /* USER CODE END SysTick_IRQn 0 */
   HAL_IncTick();
+#ifdef BT_RTOS
+  /* vPortSetupTimerInterrupt keeps this physical source at 1 kHz. */
+  if (bt_kernel_running()) { bt_irq_enter();bt_systick();bt_irq_exit(); }
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */
@@ -160,5 +177,13 @@ void EXTI4_15_IRQHandler(void)
 
 /* USER CODE BEGIN UART_IRQ */
 extern UART_HandleTypeDef huart2;
-void USART2_IRQHandler(void){HAL_UART_IRQHandler(&huart2);}
+void USART2_IRQHandler(void){
+#ifdef BT_RTOS
+  if (bt_kernel_running()) bt_irq_enter();
+#endif
+  HAL_UART_IRQHandler(&huart2);
+#ifdef BT_RTOS
+  if (bt_kernel_running()) bt_irq_exit();
+#endif
+}
 /* USER CODE END UART_IRQ */

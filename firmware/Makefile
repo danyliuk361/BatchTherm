@@ -68,6 +68,13 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
 
+ifeq ($(RTOS),1)
+C_SOURCES += Platform/bt_rtos.c Platform/bt_bench.c \
+ Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
+ Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c \
+ Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+endif
+
 # ASM sources
 ASM_SOURCES =  \
 startup_stm32c031xx.s
@@ -129,6 +136,12 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
 -IDrivers/CMSIS/Include
 
+ifeq ($(RTOS),1)
+C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+C_DEFS += -DBT_RTOS=1 -DBT_TICK_HZ=$(BT_TICK_HZ) -DBT_DIAG=$(BT_DIAG) -DBT_HEAP_BYTES=$(BT_HEAP_BYTES) -DBT_STACK_CHECK=$(BT_STACK_CHECK)
+OPT += -flto
+endif
+
 
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
@@ -151,11 +164,17 @@ CFLAGS += -Wextra -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)"
 #######################################
 # link script
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
+ifeq ($(RTOS),1)
+LDSCRIPT = STM32C031C6Tx_RTOS.ld
+endif
 
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
 LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+ifeq ($(RTOS),1)
+LDFLAGS += -flto -save-temps=obj -fstack-usage
+endif
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -177,7 +196,7 @@ $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR)
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
 
-$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile
+$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile $(LDSCRIPT) STM32C031C6Tx_FLASH.ld
 	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@
 
@@ -205,3 +224,8 @@ clean:
 
 # ST vendor functions intentionally leave family-specific parameters unused.
 $(filter build/stm32c0xx_hal_%.o,$(OBJECTS)): CFLAGS += -Wno-unused-parameter
+
+# V11 ARM_CM0 separates naked context assembly from port.c. Keep its symbols
+# visible to the assembler, and wrap only the upstream tick C function.
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler -fno-lto
+$(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
