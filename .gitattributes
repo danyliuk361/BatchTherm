@@ -8,3 +8,9 @@
 docs/captures/lab3/** -text
 docs/evidence/lab3/** -text
 docs/metrics/lab3/** -text
+
+# Keep recorded Lab 4 firmware and captures byte-identical across checkouts.
+docs/evidence/lab4/** -text
+docs/evidence/lab4/**/*.hex binary
+docs/evidence/lab4/**/*.log binary
+docs/firmware/lab4/*.hex binary

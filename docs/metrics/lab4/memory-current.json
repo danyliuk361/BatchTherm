@@ -1,0 +1,1116 @@
+{
+  "elf": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "flash": 32596,
+  "ram_linker_total": 11968,
+  "ram_decomposition": {
+    "task_stacks": 3968,
+    "task_control_blocks": 552,
+    "rtos_heap_reserved": 512,
+    "queue_controls_and_copied_payloads": 1188,
+    "diagnostic_trace_and_state_snapshot": 800,
+    "remaining_data_bss_and_alignment": 3116,
+    "MSP_reserved": 1536,
+    "linker_alignment": 4,
+    "kernel_global_state": 292
+  },
+  "ram_symbol_groups": {
+    "task_stacks": [
+      "lid_stack",
+      "control_stack",
+      "bmp_stack",
+      "sd_stack",
+      "tx_stack",
+      "idle_stack"
+    ],
+    "task_control_blocks": [
+      "tcbs",
+      "idle_tcb"
+    ],
+    "rtos_heap_reserved": [
+      "ucHeap"
+    ],
+    "queue_controls_and_copied_payloads": [
+      "tx_queue_control",
+      "ambient_queue_control",
+      "durable_queue_control",
+      "tx_bytes",
+      "ambient_queue_bytes",
+      "durable_queue_bytes"
+    ],
+    "diagnostic_trace_and_state_snapshot": [
+      "trace_rows",
+      "state.0"
+    ]
+  },
+  "symbols": [
+    {
+      "address": 536870912,
+      "bytes": 1,
+      "type": "d",
+      "name": "ambient_result"
+    },
+    {
+      "address": 536871024,
+      "bytes": 1,
+      "type": "b",
+      "name": "completed.1"
+    },
+    {
+      "address": 536870928,
+      "bytes": 1,
+      "type": "d",
+      "name": "desired_address"
+    },
+    {
+      "address": 536872300,
+      "bytes": 1,
+      "type": "b",
+      "name": "discard"
+    },
+    {
+      "address": 536871118,
+      "bytes": 1,
+      "type": "b",
+      "name": "failed"
+    },
+    {
+      "address": 536872288,
+      "bytes": 1,
+      "type": "b",
+      "name": "first_frame"
+    },
+    {
+      "address": 536871604,
+      "bytes": 1,
+      "type": "b",
+      "name": "kernel_running"
+    },
+    {
+      "address": 536872252,
+      "bytes": 1,
+      "type": "b",
+      "name": "lid_changed"
+    },
+    {
+      "address": 536872244,
+      "bytes": 1,
+      "type": "b",
+      "name": "lid_trip"
+    },
+    {
+      "address": 536870929,
+      "bytes": 1,
+      "type": "d",
+      "name": "ntc_result"
+    },
+    {
+      "address": 536871676,
+      "bytes": 1,
+      "type": "b",
+      "name": "operation"
+    },
+    {
+      "address": 536872333,
+      "bytes": 1,
+      "type": "b",
+      "name": "raw_closed"
+    },
+    {
+      "address": 536872332,
+      "bytes": 1,
+      "type": "b",
+      "name": "raw_known"
+    },
+    {
+      "address": 536871232,
+      "bytes": 1,
+      "type": "b",
+      "name": "received_byte"
+    },
+    {
+      "address": 536871117,
+      "bytes": 1,
+      "type": "b",
+      "name": "recovering"
+    },
+    {
+      "address": 536871524,
+      "bytes": 1,
+      "type": "b",
+      "name": "rx_head"
+    },
+    {
+      "address": 536871233,
+      "bytes": 1,
+      "type": "b",
+      "name": "rx_rearm_pending"
+    },
+    {
+      "address": 536871525,
+      "bytes": 1,
+      "type": "b",
+      "name": "rx_tail"
+    },
+    {
+      "address": 536871116,
+      "bytes": 1,
+      "type": "b",
+      "name": "scanning"
+    },
+    {
+      "address": 536871184,
+      "bytes": 1,
+      "type": "b",
+      "name": "trace_armed"
+    },
+    {
+      "address": 536871660,
+      "bytes": 2,
+      "type": "b",
+      "name": "ambient_dc"
+    },
+    {
+      "address": 536872280,
+      "bytes": 2,
+      "type": "b",
+      "name": "sample_dc"
+    },
+    {
+      "address": 536870916,
+      "bytes": 4,
+      "type": "D",
+      "name": "SystemCoreClock"
+    },
+    {
+      "address": 536881024,
+      "bytes": 4,
+      "type": "B",
+      "name": "__stdio_exit_handler"
+    },
+    {
+      "address": 536870940,
+      "bytes": 4,
+      "type": "D",
+      "name": "_impure_ptr"
+    },
+    {
+      "address": 536871664,
+      "bytes": 4,
+      "type": "b",
+      "name": "abort_lf"
+    },
+    {
+      "address": 536871152,
+      "bytes": 4,
+      "type": "b",
+      "name": "accounted_at"
+    },
+    {
+      "address": 536872284,
+      "bytes": 4,
+      "type": "b",
+      "name": "adc_count"
+    },
+    {
+      "address": 536871980,
+      "bytes": 4,
+      "type": "b",
+      "name": "ambient_queue"
+    },
+    {
+      "address": 536871052,
+      "bytes": 4,
+      "type": "b",
+      "name": "ambient_time"
+    },
+    {
+      "address": 536872328,
+      "bytes": 4,
+      "type": "b",
+      "name": "beats"
+    },
+    {
+      "address": 536871720,
+      "bytes": 4,
+      "type": "b",
+      "name": "began"
+    },
+    {
+      "address": 536872264,
+      "bytes": 4,
+      "type": "b",
+      "name": "bmp_count"
+    },
+    {
+      "address": 536871516,
+      "bytes": 4,
+      "type": "b",
+      "name": "bt_control_handle"
+    },
+    {
+      "address": 536871496,
+      "bytes": 4,
+      "type": "b",
+      "name": "busy_us"
+    },
+    {
+      "address": 536872304,
+      "bytes": 4,
+      "type": "b",
+      "name": "commands"
+    },
+    {
+      "address": 536871500,
+      "bytes": 4,
+      "type": "b",
+      "name": "committed"
+    },
+    {
+      "address": 536870924,
+      "bytes": 4,
+      "type": "d",
+      "name": "current_id"
+    },
+    {
+      "address": 536871608,
+      "bytes": 4,
+      "type": "b",
+      "name": "divider.1"
+    },
+    {
+      "address": 536871784,
+      "bytes": 4,
+      "type": "b",
+      "name": "due_beat"
+    },
+    {
+      "address": 536871772,
+      "bytes": 4,
+      "type": "b",
+      "name": "due_bmp"
+    },
+    {
+      "address": 536871780,
+      "bytes": 4,
+      "type": "b",
+      "name": "due_lid"
+    },
+    {
+      "address": 536871776,
+      "bytes": 4,
+      "type": "b",
+      "name": "due_sample"
+    },
+    {
+      "address": 536871724,
+      "bytes": 4,
+      "type": "b",
+      "name": "durable_queue"
+    },
+    {
+      "address": 536872268,
+      "bytes": 4,
+      "type": "b",
+      "name": "error_count"
+    },
+    {
+      "address": 536871732,
+      "bytes": 4,
+      "type": "b",
+      "name": "export_end"
+    },
+    {
+      "address": 536871728,
+      "bytes": 4,
+      "type": "b",
+      "name": "export_next"
+    },
+    {
+      "address": 536871512,
+      "bytes": 4,
+      "type": "b",
+      "name": "fatal_task_name"
+    },
+    {
+      "address": 536871508,
+      "bytes": 4,
+      "type": "b",
+      "name": "front"
+    },
+    {
+      "address": 536871628,
+      "bytes": 4,
+      "type": "b",
+      "name": "heap_attempts"
+    },
+    {
+      "address": 536871192,
+      "bytes": 4,
+      "type": "b",
+      "name": "irq_begin"
+    },
+    {
+      "address": 536871120,
+      "bytes": 4,
+      "type": "b",
+      "name": "irq_depth"
+    },
+    {
+      "address": 536871196,
+      "bytes": 4,
+      "type": "b",
+      "name": "irq_us"
+    },
+    {
+      "address": 536872248,
+      "bytes": 4,
+      "type": "b",
+      "name": "lid_trip_us"
+    },
+    {
+      "address": 536872308,
+      "bytes": 4,
+      "type": "b",
+      "name": "miss_bmp"
+    },
+    {
+      "address": 536872312,
+      "bytes": 4,
+      "type": "b",
+      "name": "miss_lid"
+    },
+    {
+      "address": 536872276,
+      "bytes": 4,
+      "type": "b",
+      "name": "miss_sample"
+    },
+    {
+      "address": 536871504,
+      "bytes": 4,
+      "type": "b",
+      "name": "pending"
+    },
+    {
+      "address": 536872316,
+      "bytes": 4,
+      "type": "b",
+      "name": "previous_bmp"
+    },
+    {
+      "address": 536872320,
+      "bytes": 4,
+      "type": "b",
+      "name": "previous_lid"
+    },
+    {
+      "address": 536872240,
+      "bytes": 4,
+      "type": "b",
+      "name": "previous_loop"
+    },
+    {
+      "address": 536872272,
+      "bytes": 4,
+      "type": "b",
+      "name": "previous_sample"
+    },
+    {
+      "address": 536871352,
+      "bytes": 4,
+      "type": "B",
+      "name": "pxCurrentTCB"
+    },
+    {
+      "address": 536871204,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxDelayedTaskList"
+    },
+    {
+      "address": 536871868,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxEnd"
+    },
+    {
+      "address": 536871348,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxOverflowDelayedTaskList"
+    },
+    {
+      "address": 536872336,
+      "bytes": 4,
+      "type": "b",
+      "name": "raw_seen_us"
+    },
+    {
+      "address": 536871668,
+      "bytes": 4,
+      "type": "b",
+      "name": "reaction_origin_us"
+    },
+    {
+      "address": 536871672,
+      "bytes": 4,
+      "type": "b",
+      "name": "rejected"
+    },
+    {
+      "address": 536871240,
+      "bytes": 4,
+      "type": "b",
+      "name": "rx_errors"
+    },
+    {
+      "address": 536871528,
+      "bytes": 4,
+      "type": "b",
+      "name": "rx_overflow"
+    },
+    {
+      "address": 536871236,
+      "bytes": 4,
+      "type": "b",
+      "name": "rx_rearm"
+    },
+    {
+      "address": 536872292,
+      "bytes": 4,
+      "type": "b",
+      "name": "seen_loss"
+    },
+    {
+      "address": 536871180,
+      "bytes": 4,
+      "type": "b",
+      "name": "switches"
+    },
+    {
+      "address": 536871620,
+      "bytes": 4,
+      "type": "b",
+      "name": "tick_max"
+    },
+    {
+      "address": 536871616,
+      "bytes": 4,
+      "type": "b",
+      "name": "tick_min"
+    },
+    {
+      "address": 536871612,
+      "bytes": 4,
+      "type": "b",
+      "name": "tick_n"
+    },
+    {
+      "address": 536871624,
+      "bytes": 4,
+      "type": "b",
+      "name": "tick_sum"
+    },
+    {
+      "address": 536871188,
+      "bytes": 4,
+      "type": "b",
+      "name": "trace_used"
+    },
+    {
+      "address": 536871644,
+      "bytes": 4,
+      "type": "b",
+      "name": "tx_fail"
+    },
+    {
+      "address": 536871640,
+      "bytes": 4,
+      "type": "b",
+      "name": "tx_queue"
+    },
+    {
+      "address": 536871020,
+      "bytes": 4,
+      "type": "d",
+      "name": "ulCriticalNesting"
+    },
+    {
+      "address": 536872344,
+      "bytes": 4,
+      "type": "b",
+      "name": "ulTaskSwitchedInTime"
+    },
+    {
+      "address": 536872340,
+      "bytes": 4,
+      "type": "b",
+      "name": "ulTotalRunTime"
+    },
+    {
+      "address": 536872296,
+      "bytes": 4,
+      "type": "b",
+      "name": "used"
+    },
+    {
+      "address": 536871088,
+      "bytes": 4,
+      "type": "b",
+      "name": "uwTick"
+    },
+    {
+      "address": 536870920,
+      "bytes": 4,
+      "type": "d",
+      "name": "uwTickPrio"
+    },
+    {
+      "address": 536871556,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxCurrentNumberOfTasks"
+    },
+    {
+      "address": 536871200,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxSchedulerSuspended"
+    },
+    {
+      "address": 536871600,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxTaskNumber"
+    },
+    {
+      "address": 536871520,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxTopReadyPriority"
+    },
+    {
+      "address": 536872064,
+      "bytes": 4,
+      "type": "b",
+      "name": "window_at"
+    },
+    {
+      "address": 536872324,
+      "bytes": 4,
+      "type": "b",
+      "name": "window_begin"
+    },
+    {
+      "address": 536871876,
+      "bytes": 4,
+      "type": "b",
+      "name": "xFreeBytesRemaining"
+    },
+    {
+      "address": 536871872,
+      "bytes": 4,
+      "type": "b",
+      "name": "xMinimumEverFreeBytesRemaining"
+    },
+    {
+      "address": 536871208,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNextTaskUnblockTime"
+    },
+    {
+      "address": 536871632,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumOfOverflows"
+    },
+    {
+      "address": 536871880,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumberOfSuccessfulAllocations"
+    },
+    {
+      "address": 536871884,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumberOfSuccessfulFrees"
+    },
+    {
+      "address": 536871636,
+      "bytes": 4,
+      "type": "b",
+      "name": "xPendedTicks"
+    },
+    {
+      "address": 536871212,
+      "bytes": 4,
+      "type": "b",
+      "name": "xSchedulerRunning"
+    },
+    {
+      "address": 536871344,
+      "bytes": 4,
+      "type": "b",
+      "name": "xTickCount"
+    },
+    {
+      "address": 536871552,
+      "bytes": 4,
+      "type": "b",
+      "name": "xYieldPendings"
+    },
+    {
+      "address": 536872256,
+      "bytes": 8,
+      "type": "b",
+      "name": "lid"
+    },
+    {
+      "address": 536870930,
+      "bytes": 8,
+      "type": "d",
+      "name": "profile"
+    },
+    {
+      "address": 536871736,
+      "bytes": 8,
+      "type": "b",
+      "name": "xStart"
+    },
+    {
+      "address": 536871968,
+      "bytes": 12,
+      "type": "b",
+      "name": "ambient_queue_bytes"
+    },
+    {
+      "address": 536871648,
+      "bytes": 12,
+      "type": "b",
+      "name": "sample"
+    },
+    {
+      "address": 536871216,
+      "bytes": 16,
+      "type": "b",
+      "name": "transfer_job"
+    },
+    {
+      "address": 536871560,
+      "bytes": 20,
+      "type": "b",
+      "name": "xDelayedTaskList1"
+    },
+    {
+      "address": 536871580,
+      "bytes": 20,
+      "type": "b",
+      "name": "xDelayedTaskList2"
+    },
+    {
+      "address": 536871532,
+      "bytes": 20,
+      "type": "b",
+      "name": "xPendingReadyList"
+    },
+    {
+      "address": 536871356,
+      "bytes": 20,
+      "type": "b",
+      "name": "xSuspendedTaskList"
+    },
+    {
+      "address": 536871092,
+      "bytes": 24,
+      "type": "b",
+      "name": "card"
+    },
+    {
+      "address": 536871156,
+      "bytes": 24,
+      "type": "b",
+      "name": "handles"
+    },
+    {
+      "address": 536871028,
+      "bytes": 24,
+      "type": "b",
+      "name": "object.0"
+    },
+    {
+      "address": 536871744,
+      "bytes": 28,
+      "type": "b",
+      "name": "ambient"
+    },
+    {
+      "address": 536871124,
+      "bytes": 28,
+      "type": "b",
+      "name": "cpu"
+    },
+    {
+      "address": 536871056,
+      "bytes": 32,
+      "type": "b",
+      "name": "current"
+    },
+    {
+      "address": 536871680,
+      "bytes": 40,
+      "type": "b",
+      "name": "last"
+    },
+    {
+      "address": 536870944,
+      "bytes": 76,
+      "type": "D",
+      "name": "_impure_data"
+    },
+    {
+      "address": 536871888,
+      "bytes": 80,
+      "type": "b",
+      "name": "ambient_queue_control"
+    },
+    {
+      "address": 536871984,
+      "bytes": 80,
+      "type": "b",
+      "name": "durable_queue_control"
+    },
+    {
+      "address": 536872160,
+      "bytes": 80,
+      "type": "b",
+      "name": "line"
+    },
+    {
+      "address": 536871788,
+      "bytes": 80,
+      "type": "b",
+      "name": "tx_queue_control"
+    },
+    {
+      "address": 536872068,
+      "bytes": 92,
+      "type": "b",
+      "name": "idle_tcb"
+    },
+    {
+      "address": 536871244,
+      "bytes": 100,
+      "type": "b",
+      "name": "adc"
+    },
+    {
+      "address": 536871376,
+      "bytes": 120,
+      "type": "b",
+      "name": "pxReadyTasksLists"
+    },
+    {
+      "address": 536880528,
+      "bytes": 128,
+      "type": "b",
+      "name": "rx_ring"
+    },
+    {
+      "address": 536880656,
+      "bytes": 144,
+      "type": "b",
+      "name": "huart2"
+    },
+    {
+      "address": 536873636,
+      "bytes": 160,
+      "type": "b",
+      "name": "durable_queue_bytes"
+    },
+    {
+      "address": 536880800,
+      "bytes": 224,
+      "type": "b",
+      "name": "metrics"
+    },
+    {
+      "address": 536873796,
+      "bytes": 256,
+      "type": "b",
+      "name": "idle_stack"
+    },
+    {
+      "address": 536878736,
+      "bytes": 288,
+      "type": "b",
+      "name": "state.0"
+    },
+    {
+      "address": 536881028,
+      "bytes": 312,
+      "type": "B",
+      "name": "__sf"
+    },
+    {
+      "address": 536877840,
+      "bytes": 384,
+      "type": "b",
+      "name": "lid_stack"
+    },
+    {
+      "address": 536877380,
+      "bytes": 460,
+      "type": "b",
+      "name": "tcbs"
+    },
+    {
+      "address": 536879536,
+      "bytes": 480,
+      "type": "b",
+      "name": "queue"
+    },
+    {
+      "address": 536880016,
+      "bytes": 512,
+      "type": "b",
+      "name": "lf_time"
+    },
+    {
+      "address": 536879024,
+      "bytes": 512,
+      "type": "b",
+      "name": "sector_buffer"
+    },
+    {
+      "address": 536878224,
+      "bytes": 512,
+      "type": "b",
+      "name": "trace_rows"
+    },
+    {
+      "address": 536874052,
+      "bytes": 512,
+      "type": "b",
+      "name": "tx_stack"
+    },
+    {
+      "address": 536872348,
+      "bytes": 512,
+      "type": "b",
+      "name": "ucHeap"
+    },
+    {
+      "address": 536875524,
+      "bytes": 704,
+      "type": "b",
+      "name": "bmp_stack"
+    },
+    {
+      "address": 536872860,
+      "bytes": 776,
+      "type": "b",
+      "name": "tx_bytes"
+    },
+    {
+      "address": 536874564,
+      "bytes": 960,
+      "type": "b",
+      "name": "sd_stack"
+    },
+    {
+      "address": 536876228,
+      "bytes": 1152,
+      "type": "b",
+      "name": "control_stack"
+    }
+  ],
+  "baseline_flash": 27616,
+  "baseline_ram": 5024,
+  "flash_delta": 4980,
+  "flash_delta_percent": 18.03302433371958,
+  "ram_delta": 6944,
+  "ram_delta_percent": 138.21656050955414,
+  "limits": [
+    "LTO inlines kernel code into application functions: per-object FLASH allocation is not exact. Symbol inventory/map is retained; no false exact kernel/application split.",
+    "RAM groups are disjoint reserved storage, not additional dynamic allocations; remaining includes scheduler globals, HAL/application/libc state and alignment.",
+    "Heap live peak512-480=32B includes allocator metadata; startup current usage512-496=16B; totalheap not added twice."
+  ],
+  "text_partition_source_origin": {
+    "unattributed": 132,
+    "runtime_CRT_libgcc_libc": 7372,
+    "application_and_integration": 10676,
+    "HAL_CMSIS": 6248,
+    "FreeRTOS_kernel_port": 5180,
+    "alignment_or_not_disassembled": 36
+  },
+  "text_partition_method": "Same measuredELF objdump -dl; machine bytes assigned to current DWARF line origin, symbol fallback for CRT/libgcc/libc; vectors/rodata/initdata separate. LTO source origin is descriptive, not a non-inlined semantic ownership or runtime-cost estimate.",
+  "text_partition_evidence": "preparation/disassembly-rtos-hal-clock.txt",
+  "kernel_RAM_global_symbols": [
+    {
+      "address": 536871352,
+      "bytes": 4,
+      "type": "B",
+      "name": "pxCurrentTCB"
+    },
+    {
+      "address": 536871204,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxDelayedTaskList"
+    },
+    {
+      "address": 536871868,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxEnd"
+    },
+    {
+      "address": 536871348,
+      "bytes": 4,
+      "type": "b",
+      "name": "pxOverflowDelayedTaskList"
+    },
+    {
+      "address": 536871020,
+      "bytes": 4,
+      "type": "d",
+      "name": "ulCriticalNesting"
+    },
+    {
+      "address": 536872344,
+      "bytes": 4,
+      "type": "b",
+      "name": "ulTaskSwitchedInTime"
+    },
+    {
+      "address": 536872340,
+      "bytes": 4,
+      "type": "b",
+      "name": "ulTotalRunTime"
+    },
+    {
+      "address": 536871556,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxCurrentNumberOfTasks"
+    },
+    {
+      "address": 536871200,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxSchedulerSuspended"
+    },
+    {
+      "address": 536871600,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxTaskNumber"
+    },
+    {
+      "address": 536871520,
+      "bytes": 4,
+      "type": "b",
+      "name": "uxTopReadyPriority"
+    },
+    {
+      "address": 536871876,
+      "bytes": 4,
+      "type": "b",
+      "name": "xFreeBytesRemaining"
+    },
+    {
+      "address": 536871872,
+      "bytes": 4,
+      "type": "b",
+      "name": "xMinimumEverFreeBytesRemaining"
+    },
+    {
+      "address": 536871208,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNextTaskUnblockTime"
+    },
+    {
+      "address": 536871632,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumOfOverflows"
+    },
+    {
+      "address": 536871880,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumberOfSuccessfulAllocations"
+    },
+    {
+      "address": 536871884,
+      "bytes": 4,
+      "type": "b",
+      "name": "xNumberOfSuccessfulFrees"
+    },
+    {
+      "address": 536871636,
+      "bytes": 4,
+      "type": "b",
+      "name": "xPendedTicks"
+    },
+    {
+      "address": 536871212,
+      "bytes": 4,
+      "type": "b",
+      "name": "xSchedulerRunning"
+    },
+    {
+      "address": 536871344,
+      "bytes": 4,
+      "type": "b",
+      "name": "xTickCount"
+    },
+    {
+      "address": 536871552,
+      "bytes": 4,
+      "type": "b",
+      "name": "xYieldPendings"
+    },
+    {
+      "address": 536871736,
+      "bytes": 8,
+      "type": "b",
+      "name": "xStart"
+    },
+    {
+      "address": 536871560,
+      "bytes": 20,
+      "type": "b",
+      "name": "xDelayedTaskList1"
+    },
+    {
+      "address": 536871580,
+      "bytes": 20,
+      "type": "b",
+      "name": "xDelayedTaskList2"
+    },
+    {
+      "address": 536871532,
+      "bytes": 20,
+      "type": "b",
+      "name": "xPendingReadyList"
+    },
+    {
+      "address": 536871356,
+      "bytes": 20,
+      "type": "b",
+      "name": "xSuspendedTaskList"
+    },
+    {
+      "address": 536871376,
+      "bytes": 120,
+      "type": "b",
+      "name": "pxReadyTasksLists"
+    }
+  ],
+  "kernel_RAM_global_bytes": 292,
+  "kernel_RAM_method": "Exact measuredELF RAMsymbols for tasks.c scheduler lists/counters, ARM_CM0 port nesting andheap_4 allocator metadata, excludingstack/TCB/queue/ucHeap groups. Remaininggroupcontainsapplication/HAL/CRT, not classifiedasallapp."
+}

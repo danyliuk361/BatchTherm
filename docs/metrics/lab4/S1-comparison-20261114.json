@@ -1,0 +1,118 @@
+{
+  "day14-rtos-S1-22": {
+    "run": {
+      "mode": "s1",
+      "version": "rtos-hal-clock",
+      "started": "2026-11-14T09:11:59.573133+00:00",
+      "status": "captured",
+      "elf_sha256": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+      "hex_sha256": "9df7e2dcea3e3fe4f6e0a28c1e4508188617b673dff8a27229babd58d66caff6",
+      "events": [
+        {
+          "utc": "2026-11-14T09:12:22.970568+00:00",
+          "mcu_heart_ms": 5009,
+          "tx": "measure\n"
+        },
+        {
+          "utc": "2026-11-14T09:13:22.965119+00:00",
+          "mcu_heart_ms": 65009,
+          "tx": "stats\n"
+        }
+      ],
+      "method": "native Code + external fixture + RFC2217",
+      "privacy": {
+        "actualWorkspace": true,
+        "actualUserProfile": true
+      },
+      "measure_start_ms": 5009,
+      "measure_end_ms": 65009,
+      "ended": "2026-11-14T09:13:23.571551+00:00",
+      "capture_sha256": "ee2a97872fc1364878900928bea0a0f6d4e24f9293fc36c6ea19b4200d147917",
+      "sd_after_sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+      "native_stopped_utc": "2026-11-14T09:17:52.711072+00:00"
+    },
+    "stats": [
+      "HEAP total=512 free=496 min_free=480",
+      "FIRST t=327 us=327000 n=250 a=240",
+      "WINDOW t=5080 us=5079000 stack=680 alloc_attempts=0",
+      "HEAP total=512 free=496 min_free=480",
+      "MET name=loop n=59609 min=0 max=4000 sum=59999000",
+      "MET name=lid n=12001 min=0 max=0 sum=0",
+      "MET name=ntc n=600 min=1000 max=1000 sum=600000",
+      "MET name=bmp n=300 min=48000 max=49000 sum=14403000",
+      "MET name=rx n=1 min=2000 max=2000 sum=2000",
+      "MET name=sd n=0 min=0 max=0 sum=0",
+      "MET name=heart n=60 min=1000 max=2000 sum=90000",
+      "MET name=adc_gate n=600 min=1000 max=1000 sum=600000",
+      "MET name=lid_period n=12004 min=5000 max=5000 sum=60020000",
+      "MET name=ntc_period n=599 min=100000 max=100000 sum=59900000",
+      "MET name=bmp_period n=299 min=187000 max=213000 sum=59807000",
+      "MET name=lid_latency n=0 min=0 max=0 sum=0",
+      "MET name=status_latency n=0 min=0 max=0 sum=0",
+      "MET name=abort_latency n=0 min=0 max=0 sum=0",
+      "COUNTS adc=651 bmp=326 errors=0 cmd=2 rejected=0 rx_overflow=0 rx_errors=0 rx_rearm=0",
+      "CLOCK method=HAL_ms resolution_us=1000 fine_method=native_VCD tim3_extension=0",
+      "TASK name=control id=1 runtime_us=770000 cpu_us=710000 stack_free=360 stack_reserved=1152 priority=3",
+      "TASK name=tx id=4 runtime_us=941000 cpu_us=851000 stack_free=160 stack_reserved=512 priority=2",
+      "TASK name=sd id=3 runtime_us=631000 cpu_us=0 stack_free=200 stack_reserved=960 priority=1",
+      "TASK name=IDLE id=5 runtime_us=48667000 cpu_us=45588000 stack_free=176 stack_reserved=256 priority=0",
+      "TASK name=lid id=0 runtime_us=10000 cpu_us=0 stack_free=244 stack_reserved=384 priority=4",
+      "TASK name=bmp id=2 runtime_us=14139000 cpu_us=12931000 stack_free=368 stack_reserved=704 priority=1",
+      "OS elapsed_us=60080000 irq_us=0 switches=189979 unknown_cpu_us=0 tx_fail=0 tick_hz=1000 tick_n=60080 tick_sum=0 tick_min=0 tick_max=0 msp=680",
+      "HEAP total=512 free=496 min_free=480",
+      "OS_END t=65473"
+    ]
+  },
+  "day14-baseline-S1-23": {
+    "run": {
+      "mode": "s1",
+      "version": "baseline",
+      "started": "2026-11-14T09:22:49.193276+00:00",
+      "status": "captured",
+      "elf_sha256": "91b42eea234e59243f39c5b5d0fd25c30985f1ef102d2bd078ce653006308403",
+      "hex_sha256": "4033be960cc9149a571e98bf0b67da9f244b62fb7c2a47b7f742a24d89ed559d",
+      "events": [
+        {
+          "utc": "2026-11-14T09:23:05.460490+00:00",
+          "mcu_heart_ms": 5042,
+          "tx": "measure\n"
+        },
+        {
+          "utc": "2026-11-14T09:24:05.507863+00:00",
+          "mcu_heart_ms": 65042,
+          "tx": "stats\n"
+        }
+      ],
+      "method": "native Code + external fixture + RFC2217",
+      "privacy": {
+        "actualWorkspace": true,
+        "actualUserProfile": true
+      },
+      "measure_start_ms": 5042,
+      "measure_end_ms": 65042,
+      "ended": "2026-11-14T09:24:05.708334+00:00",
+      "capture_sha256": "08d61c90fdb02ea7e1157b4259643c897209d3ecf3007b3422dde62f76308e2f",
+      "sd_after_sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+      "native_stopped_utc": "2026-11-14T09:24:56.282782+00:00"
+    },
+    "stats": [
+      "FIRST t=244 us=244492 n=250 a=240",
+      "WINDOW t=5183 us=5182973 stack=712 alloc_attempts=0",
+      "MET name=loop n=508687 min=94 max=43883 sum=59927459",
+      "MET name=lid n=10175 min=27 max=30 sum=280313",
+      "MET name=ntc n=600 min=1184 max=1188 sum=710913",
+      "MET name=bmp n=300 min=31437 max=31828 sum=9479546",
+      "MET name=rx n=2 min=113 max=6334 sum=6447",
+      "MET name=sd n=0 min=0 max=0 sum=0",
+      "MET name=heart n=60 min=10393 max=10900 sum=650882",
+      "MET name=adc_gate n=600 min=1123 max=1127 sum=674349",
+      "MET name=lid_period n=10174 min=352 max=48800 sum=59924038",
+      "MET name=ntc_period n=599 min=57178 max=142774 sum=59898732",
+      "MET name=bmp_period n=299 min=198643 max=201348 sum=59798659",
+      "MET name=lid_latency n=0 min=0 max=0 sum=0",
+      "MET name=status_latency n=0 min=0 max=0 sum=0",
+      "MET name=abort_latency n=0 min=0 max=0 sum=0",
+      "COUNTS adc=652 bmp=326 errors=0 cmd=2 rejected=0 rx_overflow=0 rx_errors=0 rx_rearm=0"
+    ]
+  }
+}

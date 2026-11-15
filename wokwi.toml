@@ -1,11 +1,12 @@
 [wokwi]
 version = 1
-firmware = 'docs/evidence/lab3/firmware.hex'
-elf = 'docs/evidence/lab3/firmware.elf'
-vcdFile = 'docs/captures/lab3/live.vcd'
+firmware = "docs/firmware/lab4/firmware.hex"
+elf = "docs/firmware/lab4/firmware.elf"
+vcdFile = 'local/demo/recording.vcd'
+rfc2217ServerPort = 48464
 
 [[sdcard]]
 part = 'storage'
-image = 'docs/inputs/sd-demo.img'
+image = "sim/lab4-demo/sd-lab4-demo.img"
 size = '2M'
 writeback = true

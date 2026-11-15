@@ -1,0 +1,464 @@
+{
+  "method": "Same App/Devices/Platform/Core/Tests and tests roots, C/H only; physical lines and nonblank non-comment non-preprocessor lines; no HAL/CMSIS/kernel. Diagnostic sources remain explicitly included in source-size measure, regardless of linked BT_DIAG.",
+  "lab3": {
+    "files": {
+      "firmware/App/batch.c": {
+        "sha256": "3ca8bd3a86d0184fff41dcbdab321186d971de37298536527206690d0c0920f7",
+        "physical": 134,
+        "code": 121
+      },
+      "firmware/App/batch.h": {
+        "sha256": "2e863ca07c76ec4cf6a3e0a2126a49144db4dc223d672a531329550cbb4a0619",
+        "physical": 40,
+        "code": 34
+      },
+      "firmware/App/quality.c": {
+        "sha256": "48ce90f85dc4013d888514becb6dddc6dc4bb681a64046d0c2f85e503afad36f",
+        "physical": 53,
+        "code": 52
+      },
+      "firmware/App/quality.h": {
+        "sha256": "9a4420687ffd17a80a2069cb320bc2b1fd419ac9b1903352134e3f659e0b379b",
+        "physical": 18,
+        "code": 14
+      },
+      "firmware/Devices/bmp180.c": {
+        "sha256": "422b10c6433421d8f6f27b00af22b04317663936d953f6059119f7929b9b5edf",
+        "physical": 52,
+        "code": 49
+      },
+      "firmware/Devices/devices.h": {
+        "sha256": "d156a67ab6238c9775581620d87c6b38da204143f16089f13c38d3832f8ec0bd",
+        "physical": 32,
+        "code": 26
+      },
+      "firmware/Devices/ntc.c": {
+        "sha256": "1c055d444b91530705a946d80615d6a8762f3498ea2b5cac35eb8e472b0ff31f",
+        "physical": 14,
+        "code": 11
+      },
+      "firmware/Devices/sd_stream.c": {
+        "sha256": "1815782aac9f036f12ae1d7d09f40d1bb3f770aa1d3a8cc142f1d7b20ce06340",
+        "physical": 57,
+        "code": 55
+      },
+      "firmware/Devices/sd_stream.h": {
+        "sha256": "1d55f5473e735f9f6409031d0c8abf47e89d6637eae61ab9c90f7810b35a056f",
+        "physical": 14,
+        "code": 10
+      },
+      "firmware/Devices/sdcard.c": {
+        "sha256": "9d1c44cae2a900ceb49c885830251662d9b6caa531d6742c34e11863e0a3bd3a",
+        "physical": 117,
+        "code": 116
+      },
+      "firmware/Devices/sdcard.h": {
+        "sha256": "bcc467ef951fe0f239b69eee75e86908295f7e8a1abe51577837d972a553f422",
+        "physical": 19,
+        "code": 15
+      },
+      "firmware/Platform/board.c": {
+        "sha256": "5da2c1d30b047fb63b8d43d9701f1a50c99c573c954eae740531b13561785dcb",
+        "physical": 486,
+        "code": 463
+      },
+      "firmware/Platform/board.h": {
+        "sha256": "f8e0461bc6aa83b2aada97674ed310fae6e4a54127884ccc81928bce4aa07cdb",
+        "physical": 5,
+        "code": 2
+      },
+      "firmware/Platform/lab3_io.c": {
+        "sha256": "2e266140ed53723e8cd6bf13527840b07d172491f4594f4933ade6051a1d8c78",
+        "physical": 77,
+        "code": 70
+      },
+      "firmware/Platform/lab3_io.h": {
+        "sha256": "7d15155eefc9aadae122952d03f6e8532785470732984f37736f1f141469724b",
+        "physical": 20,
+        "code": 15
+      },
+      "firmware/Platform/storage_bringup.c": {
+        "sha256": "8f37a7d5010f8293235a7c26a8ad738ee2d822128fb58272ce412da0dc37f602",
+        "physical": 155,
+        "code": 150
+      },
+      "firmware/Platform/storage_bringup.h": {
+        "sha256": "72e9f4193c431fd90d5a085db7f85eca0ed692f7aa1811d711c8be2b5f1d0ab3",
+        "physical": 5,
+        "code": 2
+      },
+      "firmware/Platform/timer_extend.h": {
+        "sha256": "2b6b0028edac328e477d6633dccce96d49d3032a76f1e6097a06da6cefdf1409",
+        "physical": 25,
+        "code": 16
+      },
+      "firmware/Core/Inc/main.h": {
+        "sha256": "c0eea391917a104bac9851c058843d11606a05c44ec62471f97c2d95ee03425c",
+        "physical": 74,
+        "code": 3
+      },
+      "firmware/Core/Inc/stm32c0xx_hal_conf.h": {
+        "sha256": "5412a2ae76e628208827218394c71f0dc150ebf3fc40ecb8d34c6e24310dc9f1",
+        "physical": 275,
+        "code": 3
+      },
+      "firmware/Core/Inc/stm32c0xx_it.h": {
+        "sha256": "d426a290394c8de983ed8742fdca8d7162b07ded3b5172b2806a367154ebad38",
+        "physical": 63,
+        "code": 8
+      },
+      "firmware/Core/Src/main.c": {
+        "sha256": "ffeee9854e781b6717659440c64added35f56780e7e96b984efd814ad45a33eb",
+        "physical": 275,
+        "code": 97
+      },
+      "firmware/Core/Src/stm32c0xx_hal_msp.c": {
+        "sha256": "ce52068519268cd11b1ac16b880b54063d1d365f4df17282adbfd29c9cb38d65",
+        "physical": 146,
+        "code": 28
+      },
+      "firmware/Core/Src/stm32c0xx_it.c": {
+        "sha256": "cff94feba076bd4b926028f4b43c3ff547d61ad4f32b4255d215098bce35a9cc",
+        "physical": 164,
+        "code": 28
+      },
+      "firmware/Core/Src/syscalls.c": {
+        "sha256": "ab00c3df1417d6249b5c9c13c4e7b926f1fec9cd10961861d3f3c8d34983b913",
+        "physical": 176,
+        "code": 115
+      },
+      "firmware/Core/Src/sysmem.c": {
+        "sha256": "8a83abe557a541a49afb3c1fb0867e5efa2fd437ea1a72d68fb570edb863ff81",
+        "physical": 35,
+        "code": 7
+      },
+      "firmware/Core/Src/system_stm32c0xx.c": {
+        "sha256": "494f06811540fce3fa6f6cb7b9226cad70ba510c7f49ac114872ee9a9a5065ef",
+        "physical": 228,
+        "code": 32
+      },
+      "tests/capture_vectors.h": {
+        "sha256": "6663e4f64e7f66c855c34471096842a122fe197614c4fabaacfae96a20ed3996",
+        "physical": 9,
+        "code": 3
+      },
+      "tests/test_batch.c": {
+        "sha256": "07941cfb34bb05bc7a3bfa66bf88dfd6c4f5fecaad702429770a11c9ad7bc657",
+        "physical": 129,
+        "code": 120
+      },
+      "tests/test_sdcard.c": {
+        "sha256": "cc7f876057b30e6490165751a35b2ee6e6880fad1a443711646337493692965f",
+        "physical": 136,
+        "code": 132
+      },
+      "tests/test_thermal.c": {
+        "sha256": "8ff06c9945cd2ce2f6fcbe640c5e85d4b04abc5ec0aa9b5cd246d254fe1ecd5d",
+        "physical": 173,
+        "code": 165
+      },
+      "tests/test_timer_extend.c": {
+        "sha256": "e1b523acfff13f03f3a544d2b878bd94d190fa45774e6d74a8724817bbc24708",
+        "physical": 19,
+        "code": 15
+      }
+    },
+    "physical": 3225,
+    "code": 1977
+  },
+  "rtos": {
+    "files": {
+      "firmware/App/batch.c": {
+        "sha256": "3ca8bd3a86d0184fff41dcbdab321186d971de37298536527206690d0c0920f7",
+        "physical": 134,
+        "code": 121
+      },
+      "firmware/App/batch.h": {
+        "sha256": "2e863ca07c76ec4cf6a3e0a2126a49144db4dc223d672a531329550cbb4a0619",
+        "physical": 40,
+        "code": 34
+      },
+      "firmware/App/quality.c": {
+        "sha256": "48ce90f85dc4013d888514becb6dddc6dc4bb681a64046d0c2f85e503afad36f",
+        "physical": 53,
+        "code": 52
+      },
+      "firmware/App/quality.h": {
+        "sha256": "9a4420687ffd17a80a2069cb320bc2b1fd419ac9b1903352134e3f659e0b379b",
+        "physical": 18,
+        "code": 14
+      },
+      "firmware/Devices/bmp180.c": {
+        "sha256": "422b10c6433421d8f6f27b00af22b04317663936d953f6059119f7929b9b5edf",
+        "physical": 52,
+        "code": 49
+      },
+      "firmware/Devices/devices.h": {
+        "sha256": "d156a67ab6238c9775581620d87c6b38da204143f16089f13c38d3832f8ec0bd",
+        "physical": 32,
+        "code": 26
+      },
+      "firmware/Devices/ntc.c": {
+        "sha256": "1c055d444b91530705a946d80615d6a8762f3498ea2b5cac35eb8e472b0ff31f",
+        "physical": 14,
+        "code": 11
+      },
+      "firmware/Devices/sd_stream.c": {
+        "sha256": "1815782aac9f036f12ae1d7d09f40d1bb3f770aa1d3a8cc142f1d7b20ce06340",
+        "physical": 57,
+        "code": 55
+      },
+      "firmware/Devices/sd_stream.h": {
+        "sha256": "1d55f5473e735f9f6409031d0c8abf47e89d6637eae61ab9c90f7810b35a056f",
+        "physical": 14,
+        "code": 10
+      },
+      "firmware/Devices/sdcard.c": {
+        "sha256": "9d1c44cae2a900ceb49c885830251662d9b6caa531d6742c34e11863e0a3bd3a",
+        "physical": 117,
+        "code": 116
+      },
+      "firmware/Devices/sdcard.h": {
+        "sha256": "bcc467ef951fe0f239b69eee75e86908295f7e8a1abe51577837d972a553f422",
+        "physical": 19,
+        "code": 15
+      },
+      "firmware/Platform/FreeRTOSConfig.h": {
+        "sha256": "71f5f21853b8e019779928950ed1b0535a0eea56695060f0dab161fd570e3d9f",
+        "physical": 61,
+        "code": 5
+      },
+      "firmware/Platform/board.c": {
+        "sha256": "dc675599befcb1634281fa6645735df3e6ee9ebc1d610e5cad5ec227fbf039f3",
+        "physical": 649,
+        "code": 572
+      },
+      "firmware/Platform/board.h": {
+        "sha256": "f8e0461bc6aa83b2aada97674ed310fae6e4a54127884ccc81928bce4aa07cdb",
+        "physical": 5,
+        "code": 2
+      },
+      "firmware/Platform/bt_bench.c": {
+        "sha256": "b88246adddf045d09f13a66cf649300c56e9f237b3dd03ada00ec0aa65abe2f1",
+        "physical": 140,
+        "code": 124
+      },
+      "firmware/Platform/bt_rtos.c": {
+        "sha256": "1f5da5ebb5ef3f9b9aea746999ff1404c28acc381f626ac029be17905507afc8",
+        "physical": 206,
+        "code": 179
+      },
+      "firmware/Platform/bt_rtos.h": {
+        "sha256": "fab714f7e437a20ba0c2560f5ded0b0a7e62eced13d0724b8417b6c4c46a0b08",
+        "physical": 25,
+        "code": 16
+      },
+      "firmware/Platform/lab3_io.c": {
+        "sha256": "f32b7bd01a195a5988d0e92d123ba2dfc21a145b79e6bad9a84531e097c78519",
+        "physical": 98,
+        "code": 73
+      },
+      "firmware/Platform/lab3_io.h": {
+        "sha256": "7d15155eefc9aadae122952d03f6e8532785470732984f37736f1f141469724b",
+        "physical": 20,
+        "code": 15
+      },
+      "firmware/Platform/storage_bringup.c": {
+        "sha256": "3847a522c3de6ce61630631c6e5bc6aea867621402d898666170f1e529d332a3",
+        "physical": 171,
+        "code": 158
+      },
+      "firmware/Platform/storage_bringup.h": {
+        "sha256": "72e9f4193c431fd90d5a085db7f85eca0ed692f7aa1811d711c8be2b5f1d0ab3",
+        "physical": 5,
+        "code": 2
+      },
+      "firmware/Platform/timer_extend.h": {
+        "sha256": "2b6b0028edac328e477d6633dccce96d49d3032a76f1e6097a06da6cefdf1409",
+        "physical": 25,
+        "code": 16
+      },
+      "firmware/Core/Inc/main.h": {
+        "sha256": "c0eea391917a104bac9851c058843d11606a05c44ec62471f97c2d95ee03425c",
+        "physical": 74,
+        "code": 3
+      },
+      "firmware/Core/Inc/stm32c0xx_hal_conf.h": {
+        "sha256": "5412a2ae76e628208827218394c71f0dc150ebf3fc40ecb8d34c6e24310dc9f1",
+        "physical": 275,
+        "code": 3
+      },
+      "firmware/Core/Inc/stm32c0xx_it.h": {
+        "sha256": "d426a290394c8de983ed8742fdca8d7162b07ded3b5172b2806a367154ebad38",
+        "physical": 63,
+        "code": 8
+      },
+      "firmware/Core/Src/main.c": {
+        "sha256": "ffeee9854e781b6717659440c64added35f56780e7e96b984efd814ad45a33eb",
+        "physical": 275,
+        "code": 97
+      },
+      "firmware/Core/Src/stm32c0xx_hal_msp.c": {
+        "sha256": "ce52068519268cd11b1ac16b880b54063d1d365f4df17282adbfd29c9cb38d65",
+        "physical": 146,
+        "code": 28
+      },
+      "firmware/Core/Src/stm32c0xx_it.c": {
+        "sha256": "4b1e027899402514c9ecc56771eee3f3536b4f61c89b2bfa360c3df310286b71",
+        "physical": 189,
+        "code": 37
+      },
+      "firmware/Core/Src/syscalls.c": {
+        "sha256": "ab00c3df1417d6249b5c9c13c4e7b926f1fec9cd10961861d3f3c8d34983b913",
+        "physical": 176,
+        "code": 115
+      },
+      "firmware/Core/Src/sysmem.c": {
+        "sha256": "8a83abe557a541a49afb3c1fb0867e5efa2fd437ea1a72d68fb570edb863ff81",
+        "physical": 35,
+        "code": 7
+      },
+      "firmware/Core/Src/system_stm32c0xx.c": {
+        "sha256": "494f06811540fce3fa6f6cb7b9226cad70ba510c7f49ac114872ee9a9a5065ef",
+        "physical": 228,
+        "code": 32
+      },
+      "tests/capture_vectors.h": {
+        "sha256": "6663e4f64e7f66c855c34471096842a122fe197614c4fabaacfae96a20ed3996",
+        "physical": 9,
+        "code": 3
+      },
+      "tests/test_batch.c": {
+        "sha256": "07941cfb34bb05bc7a3bfa66bf88dfd6c4f5fecaad702429770a11c9ad7bc657",
+        "physical": 129,
+        "code": 120
+      },
+      "tests/test_sdcard.c": {
+        "sha256": "cc7f876057b30e6490165751a35b2ee6e6880fad1a443711646337493692965f",
+        "physical": 136,
+        "code": 132
+      },
+      "tests/test_thermal.c": {
+        "sha256": "8ff06c9945cd2ce2f6fcbe640c5e85d4b04abc5ec0aa9b5cd246d254fe1ecd5d",
+        "physical": 173,
+        "code": 165
+      },
+      "tests/test_timer_extend.c": {
+        "sha256": "e1b523acfff13f03f3a544d2b878bd94d190fa45774e6d74a8724817bbc24708",
+        "physical": 19,
+        "code": 15
+      }
+    },
+    "physical": 3882,
+    "code": 2430
+  },
+  "shared_volatile_objects": {
+    "lab3": [
+      "rx_ring",
+      "rx_head",
+      "rx_tail",
+      "lf_time",
+      "rx_overflow",
+      "rx_errors",
+      "rx_rearm",
+      "rx_rearm_pending"
+    ],
+    "rtos": [
+      "rx_ring",
+      "rx_head",
+      "rx_tail",
+      "lf_time",
+      "rx_overflow",
+      "rx_errors",
+      "rx_rearm",
+      "rx_rearm_pending",
+      "desired_address",
+      "lid_trip",
+      "lid_changed",
+      "lid_trip_us",
+      "committed",
+      "pending",
+      "front",
+      "export_next",
+      "export_end",
+      "scanning",
+      "failed",
+      "recovering"
+    ],
+    "interpretation": "8→20 explicitly volatile mutable objects, arrays count once. Eight RX ISR/task objects remain;12 added objects support inter-task handoff/storage. This is not all scheduler globals and volatile alone is not synchronization."
+  },
+  "actual_logic_ownership": {
+    "lab3": "One sequential loop mutates state, 8 RX shared objects.",
+    "rtos": "One control owner retained;5 product tasks + idle,3 queues, task notifications and critical copies; more concurrency states despite same batch model."
+  },
+  "maintenance_static_example": {
+    "feature": "Add a read-only version command returning the existing build identity",
+    "scope": "Static maintenance-site inspection only; command not implemented and FR interface unchanged",
+    "lab3_sites": [
+      "board.c: command dispatch/response",
+      "CLI scenario expectation",
+      "README: command description"
+    ],
+    "rtos_sites": [
+      "board.c: command dispatch/response in existing control owner",
+      "CLI scenario expectation",
+      "README: command description"
+    ],
+    "counts": [
+      3,
+      3
+    ],
+    "reason": "Existing logger/TX abstraction carries the new line in both versions; no new shared state or task is needed."
+  },
+  "domain_phase_states": {
+    "lab3": 6,
+    "rtos": 6,
+    "names": [
+      "IDLE",
+      "RAMP",
+      "SOAK",
+      "COOL",
+      "DONE",
+      "INTERRUPTED"
+    ],
+    "source": "firmware/App/batch.h; unchanged byte-identical baseline/RTOS"
+  },
+  "own_ISR_callback_written_objects": {
+    "lab3": 7,
+    "rtos": 7,
+    "names": [
+      "rx_ring",
+      "rx_head",
+      "lf_time",
+      "rx_overflow",
+      "rx_errors",
+      "rx_rearm",
+      "rx_rearm_pending"
+    ],
+    "boolean_flags": 1,
+    "boolean_flag_name": "rx_rearm_pending",
+    "scope": "HAL_UART_RxCpltCallback/ErrorCallback plus called receive_next; rx_tail is read by ISR, not written; received_byte is populated by HAL, outside own callback write count"
+  },
+  "new_periodic_action_static_sites": {
+    "scope": "Independent noI/O periodic action, implementationintegration sites only; hypothetical inspection, not implemented",
+    "lab3": [
+      "function/data",
+      "due/period",
+      "loop release call"
+    ],
+    "rtos": [
+      "delay-until taskfunction",
+      "staticstack/TCB",
+      "xTaskCreateStatic"
+    ],
+    "common_excluded": [
+      "tests",
+      "memorybudget",
+      "documentation"
+    ],
+    "counts": [
+      3,
+      3
+    ]
+  }
+}

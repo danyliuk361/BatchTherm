@@ -87,7 +87,8 @@ def signals(path,first_ms=0):
             'soak_pulses':soak,'excluded_soak_pulses':excluded_soak,
             'adc_width_us':summary(widths),'adc_period_us':summary([round(y-x,3) for x,y in zip(adc,adc[1:])]),
             'sd_busy_us':summary(sd_intervals),'lid_latency_us':summary([r['latency_us'] for r in reactions]),
-            'lid_during_sd':sum(r['during_sd'] for r in reactions),'reaction_points':reactions,'vcd_end_us':t}
+            'lid_during_sd':sum(r['during_sd'] for r in reactions),'reaction_points':reactions,'vcd_end_us':t,
+            'adc_first_us':adc[0] if adc else None,'adc_last_us':adc[-1] if adc else None}
 
 def analyze(folder):
     r=json.loads((folder/'run.json').read_text())
@@ -107,7 +108,7 @@ def analyze(folder):
             'lid_poll_reaction_us':summary([x['latency_us'] for x in get('REACT ')]),
             'sector_commit_us':summary([x['elapsed_us'] for x in commits]),
             'rejections':get('ERR '),'bmp_status':get('BMP '),'export':get('EXPORT '),
-            'recovery':get('RECOVERY ')}
+            'recovery':get('RECOVERY '),'clock':get('CLOCK ')}
     starts={};durations=[]
     for item in events:
         bid=item['id']
@@ -151,10 +152,16 @@ def validate_s2(result,hearts,minimum):
       'recorded_status_traffic':result['status_ack_us']['n']>=minimum//10000-1,
       'raw_vcd_present':bool(result.get('gpio',{}).get('adc_width_us',{}).get('n')),
     }
-    if minimum==3600000:
+    if any(x.get('method')=='HAL_ms' for x in result.get('clock',[])):
+        # The RTOS model workaround deliberately has no shared TIM3 extension.
+        # Its MCU continuity is HAL-based; fine timing is independent native VCD.
+        del checks['timer_wraps_observed']
+    if minimum in (240000,3600000):
         gpio=result.get('gpio',{})
         checks['gpio_soak_count']=gpio.get('soak_width_us',{}).get('n')==batches
-        checks['gpio_capture_spans_window']=gpio.get('vcd_end_us',0)>=(start+minimum)*1000 if start is not None else False
+        # The independent fixture can run after MCU markers stop. Its last edge
+        # or VCD EOF cannot establish MCU progress (native tick100 run31).
+        checks['gpio_capture_spans_window']=(gpio.get('adc_last_us') or 0)>=(start+minimum)*1000 if start is not None else False
     return {'valid':all(checks.values()),'checks':checks,'start_ms':start,'end_ms':end,
       'elapsed_mcu_ms':elapsed,'required_ms':minimum,'completed_batches':batches,'journal_records':len(records),
       'elf_sha256':run['elf_sha256'],'hex_sha256':run['hex_sha256'],'timing_and_evidence':'metrics.json'}

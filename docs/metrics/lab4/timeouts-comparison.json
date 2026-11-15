@@ -1,0 +1,124 @@
+[
+  {
+    "run": "day14-baseline-timeouts-46",
+    "events": [
+      {
+        "t": 998,
+        "us": 998387,
+        "id": 1,
+        "phase": 1,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 180998,
+        "us": 180994039,
+        "id": 1,
+        "phase": 5,
+        "why": 5,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 181569,
+        "us": 181565176,
+        "id": 3,
+        "phase": 1,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 200111,
+        "us": 200107082,
+        "id": 3,
+        "phase": 2,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 205111,
+        "us": 205106980,
+        "id": 3,
+        "phase": 3,
+        "why": 0,
+        "hold": 5000,
+        "queued": 1
+      },
+      {
+        "t": 385111,
+        "us": 385103223,
+        "id": 3,
+        "phase": 5,
+        "why": 6,
+        "hold": 5000,
+        "queued": 1
+      }
+    ],
+    "RAMP_timeout_ms": 180000,
+    "COOL_timeout_ms": 180000
+  },
+  {
+    "run": "day14-rtos-timeouts-47",
+    "events": [
+      {
+        "t": 1362,
+        "us": 1362000,
+        "id": 1,
+        "phase": 1,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 181362,
+        "us": 181362000,
+        "id": 1,
+        "phase": 5,
+        "why": 5,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 182209,
+        "us": 182209000,
+        "id": 3,
+        "phase": 1,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 200109,
+        "us": 200109000,
+        "id": 3,
+        "phase": 2,
+        "why": 0,
+        "hold": 0,
+        "queued": 1
+      },
+      {
+        "t": 205109,
+        "us": 205109000,
+        "id": 3,
+        "phase": 3,
+        "why": 0,
+        "hold": 5000,
+        "queued": 1
+      },
+      {
+        "t": 385109,
+        "us": 385109000,
+        "id": 3,
+        "phase": 5,
+        "why": 6,
+        "hold": 5000,
+        "queued": 1
+      }
+    ],
+    "RAMP_timeout_ms": 180000,
+    "COOL_timeout_ms": 180000
+  }
+]

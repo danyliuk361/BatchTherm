@@ -6,3 +6,7 @@ wokwi.vcd
 tests/build/
 docs/captures/lab2/live.vcd
 docs/captures/lab3/live.vcd
+docs/captures/lab4/live.vcd
+docs/inputs/sd-lab4-demo.img
+/local/demo/recording.vcd
+/sim/lab4-demo/sd-lab4-demo.img

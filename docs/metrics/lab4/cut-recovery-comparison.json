@@ -1,0 +1,124 @@
+[
+  {
+    "version": "baseline",
+    "cut": "day15-baseline-cutcs-59",
+    "recovery": "day15-baseline-recover-60",
+    "fault": {
+      "t_us": 1596406.75,
+      "levels": {
+        "SD_BUSY": 1,
+        "CS_MCU": 0,
+        "CS_CARD": 1,
+        "SCK": 1,
+        "MOSI": 0,
+        "FAULT_MARK": 1,
+        "UART_TX": 1,
+        "UART_RX": 1
+      }
+    },
+    "committed_prefix_records": 1,
+    "recovery_records": [
+      {
+        "seq": 1,
+        "id": 1,
+        "t": 893,
+        "hold": 0,
+        "profile": [
+          600,
+          20,
+          350,
+          30
+        ],
+        "ntc": 250,
+        "bmp": 240,
+        "min": 250,
+        "max": 250,
+        "phase": 1,
+        "why": 0
+      },
+      {
+        "seq": 2,
+        "id": 1,
+        "t": 1208,
+        "hold": 0,
+        "profile": [
+          600,
+          20,
+          350,
+          30
+        ],
+        "ntc": 250,
+        "bmp": 240,
+        "min": 250,
+        "max": 250,
+        "phase": 5,
+        "why": 7
+      }
+    ],
+    "confirmed_sector_byte_identical": true,
+    "card_image_before_SHA": "e9440fde23d4e66c80ad08a7cafe348db10b746db2dcf8db62595679c7c7aedd",
+    "card_image_after_SHA": "6d2f5921445c549fb68c0dc2330869cac447987fe719d91450912ce9bb770d67",
+    "scope": "Real CMD24 payload interrupted by card-CS deassertion, followed by fresh MCU boot from native writeback. Model stores complete sectors; arbitrary torn-sector CRC cases independently host-tested. No assertion of physical power loss."
+  },
+  {
+    "version": "rtos",
+    "cut": "day15-rtos-cutcs-61",
+    "recovery": "day15-rtos-recover-62",
+    "fault": {
+      "t_us": 2001247.75,
+      "levels": {
+        "SD_BUSY": 1,
+        "CS_MCU": 0,
+        "CS_CARD": 1,
+        "SCK": 1,
+        "MOSI": 0,
+        "FAULT_MARK": 1,
+        "UART_TX": 1,
+        "UART_RX": 1
+      }
+    },
+    "committed_prefix_records": 1,
+    "recovery_records": [
+      {
+        "seq": 1,
+        "id": 1,
+        "t": 1062,
+        "hold": 0,
+        "profile": [
+          600,
+          20,
+          350,
+          30
+        ],
+        "ntc": 250,
+        "bmp": 240,
+        "min": 250,
+        "max": 250,
+        "phase": 1,
+        "why": 0
+      },
+      {
+        "seq": 2,
+        "id": 1,
+        "t": 1711,
+        "hold": 0,
+        "profile": [
+          600,
+          20,
+          350,
+          30
+        ],
+        "ntc": 250,
+        "bmp": 240,
+        "min": 250,
+        "max": 250,
+        "phase": 5,
+        "why": 7
+      }
+    ],
+    "confirmed_sector_byte_identical": true,
+    "card_image_before_SHA": "c57b00589c01fe879dec3eb0908152e55cee3daf059173745bf1f0c319984a32",
+    "card_image_after_SHA": "2533a609d2185f31a775d35e7e9c8a3165fbb8fd6573500f6db0e45738dc16e3",
+    "scope": "Real CMD24 payload interrupted by card-CS deassertion, followed by fresh MCU boot from native writeback. Model stores complete sectors; arbitrary torn-sector CRC cases independently host-tested. No assertion of physical power loss."
+  }
+]

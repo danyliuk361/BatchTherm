@@ -1,0 +1,19 @@
+{
+  "elf": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "hex": "9df7e2dcea3e3fe4f6e0a28c1e4508188617b673dff8a27229babd58d66caff6",
+  "bin": "516f23fc23c2d051221dbd6cadd50d099e60d1a204d4f1ce62c8619b0de43fb5",
+  "build_id": "bt4-hal-clock",
+  "frozen": true,
+  "rootfs_image_ID": "sha256:955a6dd68d23a5048126a700d85beaf509a9feadafa7523d7646e2f960cc6a31",
+  "rebuild_all_SHA_identical": true,
+  "candidate_firmware_archive_sha256": "b4a7e6574158538fbfd8c4349260840b505ee7ff932d3160d0fa249dea70752c",
+  "freeze_utc": "2026-11-15T10:11:47.661361+00:00",
+  "source_sha256": "658be092e9bd57b6f81daa3ed4332e237b525b65446a71aaf09868550261f83e",
+  "commands": {
+    "build": "make build BUILD_DIR=build/lab4-hal-clock BUILD_ID=bt4-hal-clock",
+    "host": "make test"
+  },
+  "board": "Nucleo-C031C6",
+  "core_hz": 48000000,
+  "wokwi": "4.1.0"
+}
