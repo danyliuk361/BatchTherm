@@ -1,0 +1,45 @@
+{
+  "owner": "Данилюк Вадим Ігорович",
+  "group": "ІО-36",
+  "product": "BatchTherm",
+  "lab": 4,
+  "date": "2026-11-15",
+  "failed_FR": [
+    "FR-01",
+    "FR-05",
+    "FR-07"
+  ],
+  "baseline_ELF": "91b42eea234e59243f39c5b5d0fd25c30985f1ef102d2bd078ce653006308403",
+  "RTOS_ELF": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "S2": {
+    "baseline": {
+      "status": "verified",
+      "continuous_MCU_ms": 3603000,
+      "DONE": 30,
+      "CRC_records": 120,
+      "evidence": {
+        "archive": "../../evidence/lab4/measurements.tar.gz",
+        "member": "day15-baseline-S2-65/S2.result.json"
+      }
+    },
+    "RTOS": {
+      "status": "environment-limited",
+      "observed_MCU_ms": 380000,
+      "DONE_UART": 3,
+      "COMMIT_UART": 14,
+      "full_hour_verified": false,
+      "cause": "HostCode Chrome_IOThread EXC_BREAKPOINT/SIGTRAP; noMCUFATAL, noVCD/writeback",
+      "evidence": {
+        "archive": "../../evidence/lab4/measurements.tar.gz",
+        "member": "day15-rtos-S2-66/host-crash-summary.json"
+      },
+      "fresh_process_pilot_20261124": {
+        "elapsed_MCU_ms": 260000,
+        "DONE_UART": 2,
+        "COMMIT_UART": 10,
+        "S2_pair_verified": false,
+        "evidence": "mac-20261124-rtos-pilot.json"
+      }
+    }
+  }
+}

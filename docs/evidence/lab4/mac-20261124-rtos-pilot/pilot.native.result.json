@@ -1,0 +1,32 @@
+{
+  "start_ms": 10009,
+  "end_ms": 270009,
+  "elapsed_mcu_ms": 260000,
+  "required_ms": 420000,
+  "completed_batches": 0,
+  "journal_records": 0,
+  "elf_sha256": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "hex_sha256": "9df7e2dcea3e3fe4f6e0a28c1e4508188617b673dff8a27229babd58d66caff6",
+  "valid": false,
+  "checks": {
+    "official_wokwi_4.1.0_privacy": true,
+    "native_capture_and_sd_writeback": false,
+    "automatic_uart_validation": false,
+    "input_hashes": true,
+    "duration_and_heartbeat_evidence": false,
+    "valid_inputs_and_uart": true,
+    "native_adc_spans_measurement": false,
+    "complete_batches": false,
+    "journal_crc_and_uart_agreement": false
+  },
+  "failure": "TRANSPORT connection failed (reader thread died)",
+  "sha256": {
+    "firmware.elf": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+    "firmware.hex": "9df7e2dcea3e3fe4f6e0a28c1e4508188617b673dff8a27229babd58d66caff6",
+    "uart.log": "bedb5cd4f9eeaa18046a6ee891fe5dd185f201603bbb06c9bd6eaa09a078d7f3",
+    "sd-before.img": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+    "sd-after.img": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+    "tx-events.jsonl": "796eba6a45cc8b3304b99c0e334bc91a4995ce7589d63aa76d446a5a10402e2c"
+  },
+  "utc": "2026-11-24T13:32:12.834180+00:00"
+}

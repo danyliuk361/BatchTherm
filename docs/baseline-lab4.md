@@ -1,8 +1,12 @@
 # Базова лінія BatchTherm для ЛР4
 
+Нижче збережено історичні результати ЛР3 від 09.11.2026. Нове парне порівняння використовує окремі дані 14–15.11.2026; див. [порівняння](comparison.md). Виміряні ELF/source для обох версій: `docs/evidence/lab4/lab3` і `docs/evidence/lab4/rtos`. Старий годинний запуск не підміняє нову пару.
+
 Збірка `f6b5827-0ba44211a1db`, Nucleo-C031C6, 48 МГц, Ubuntu 24.04, Docker, STM32 HAL, Wokwi 4.1.0. Точний [identity.json](evidence/lab3/identity.json) зберігається з ELF/HEX/BIN. ЛР4 повторює цю версію і FreeRTOS в один день, на одному стенді, з перевіркою кожної [гіпотези](limitations.md).
 
 З кореня BatchTherm:
+
+Увага: команди цього історичного розділу виконуються з джерел `refs/tags/lab3^{commit}`. У поточній гілці ЛР4 типовою є RTOS-збірка. Точні виміряні джерела містить [архів ЛР3](evidence/lab4/lab3/source.tar.gz). Повторна збірка дала ті самі ELF, HEX і BIN. Конфігурація запуску ЛР3 є в архіві, а кореневий `wokwi.toml` запускає ЛР4.
 
 ```sh
 make build BUILD_DIR=build/clock BUILD_ID=f6b5827-0ba44211a1db
@@ -44,7 +48,7 @@ python3 tools/lab3_collect.py /tmp/batchtherm-lab3/S2 /path/to/frozen
 | Межі | `probe` (5 с, 58/62/63 °C та довгий рядок), `timeouts` (180 с у RAMP і COOL), `full` (образ 512 записів) | `functional`, `timeouts`, `full` |
 | Перезапуск | `cut`: PA10 високий, немає COMMIT abort; `recover`: `SD_IMAGE=cut/sd-after.img` | `cut`, `recover` |
 
-Шляхи в колонці «Доказ» — від `docs/metrics/lab3`; захоплення в `docs/captures/lab3`. Перед порівнянням звірити реальні темпи команд по RX, інтервали і стани. На платі для brownout окремим входом зафіксувати падіння живлення SD.
+Шляхи в колонці «Доказ» — від `docs/metrics/lab3`; захоплення в `docs/captures/lab3`. Перед порівнянням звірити реальні темпи команд по RX, інтервали і стани.
 
 | Метрика | S1 | S2 | S3 |
 |---|---:|---:|---:|

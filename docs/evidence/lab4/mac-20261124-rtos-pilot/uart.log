@@ -1,0 +1,330 @@
+BOOT product=BatchTherm lab=4 build=bt4-hal-clock core=48000000 units=dC
+HEAP total=512 free=496 min_free=480
+LID t=35 us=35000 closed=1
+SD init=0 t=166 ocr=c0ff8000
+BMP t=324 result=0 temp=240 ut=29028 addr=77
+FIRST t=327 us=327000 n=250 a=240
+JOURNAL ready=0 t=977 last_id=0
+HEART t=1009 us=1009000 hb=1 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=2009 us=2009000 hb=2 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=3009 us=3009000 hb=3 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=4009 us=4009000 hb=4 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=5009 us=5009000 hb=5 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=6009 us=6009000 hb=6 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=7009 us=7009000 hb=7 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=8009 us=8009000 hb=8 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=9009 us=9009000 hb=9 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+HEART t=10009 us=10009000 hb=10 phase=0 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+WINDOW t=10206 us=10206000 stack=680 alloc_attempts=0
+EV t=10405 us=10405000 id=1 phase=1 why=0 hold=0 queued=1
+HEART t=11009 us=11009000 hb=11 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=0 rx=0 err=0 rearm=0 w=0
+COMMIT seq=1 id=1 phase=1 why=0 t=11170 elapsed_us=750000
+ACK cmd=start id=1 seq=1
+HEART t=12009 us=12009000 hb=12 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=13009 us=13009000 hb=13 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=14009 us=14009000 hb=14 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=15009 us=15009000 hb=15 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=16009 us=16009000 hb=16 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=17009 us=17009000 hb=17 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+HEART t=18009 us=18009000 hb=18 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=1 rx=0 err=0 rearm=0 w=0
+EV t=18109 us=18109000 id=1 phase=2 why=0 hold=0 queued=1
+COMMIT seq=2 id=1 phase=2 why=0 t=18831 elapsed_us=711000
+HEART t=19009 us=19009000 hb=19 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=20009 us=20009000 hb=20 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=20172 lat_us=0 id=1 phase=2 why=0 j=2 sd=1 l=1 nv=1 av=1
+HEART t=21009 us=21009000 hb=21 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=22009 us=22009000 hb=22 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=23009 us=23009000 hb=23 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=24009 us=24009000 hb=24 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=25009 us=25009000 hb=25 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=26009 us=26009000 hb=26 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=27009 us=27009000 hb=27 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=28009 us=28009000 hb=28 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=29009 us=29009000 hb=29 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=30009 us=30009000 hb=30 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=30147 lat_us=0 id=1 phase=2 why=0 j=2 sd=1 l=1 nv=1 av=1
+HEART t=31009 us=31009000 hb=31 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=32009 us=32009000 hb=32 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=33009 us=33009000 hb=33 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=34009 us=34009000 hb=34 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=35009 us=35009000 hb=35 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=36009 us=36009000 hb=36 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=37009 us=37009000 hb=37 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=38009 us=38009000 hb=38 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=39009 us=39009000 hb=39 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=40009 us=40009000 hb=40 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=40114 lat_us=0 id=1 phase=2 why=0 j=2 sd=1 l=1 nv=1 av=1
+HEART t=41009 us=41009000 hb=41 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=42009 us=42009000 hb=42 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=43009 us=43009000 hb=43 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=44009 us=44009000 hb=44 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=45009 us=45009000 hb=45 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=46009 us=46009000 hb=46 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=47009 us=47009000 hb=47 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+HEART t=48009 us=48009000 hb=48 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=2 rx=0 err=0 rearm=0 w=0
+EV t=48109 us=48109000 id=1 phase=3 why=0 hold=30000 queued=1
+COMMIT seq=3 id=1 phase=3 why=0 t=48834 elapsed_us=713000
+HEART t=49009 us=49009000 hb=49 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=50009 us=50009000 hb=50 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=50098 lat_us=1000 id=1 phase=3 why=0 j=3 sd=1 l=1 nv=1 av=1
+HEART t=51009 us=51009000 hb=51 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=52009 us=52009000 hb=52 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=53009 us=53009000 hb=53 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=54009 us=54009000 hb=54 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=55009 us=55009000 hb=55 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=56009 us=56009000 hb=56 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=57009 us=57009000 hb=57 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=58009 us=58009000 hb=58 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=59009 us=59009000 hb=59 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=60009 us=60009000 hb=60 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEAP total=512 free=496 min_free=480
+ACK cmd=status t=60081 lat_us=0 id=1 phase=3 why=0 j=3 sd=1 l=1 nv=1 av=1
+HEART t=61009 us=61009000 hb=61 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=62009 us=62009000 hb=62 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=63009 us=63009000 hb=63 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=64009 us=64009000 hb=64 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+HEART t=65009 us=65009000 hb=65 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=3 rx=0 err=0 rearm=0 w=0
+EV t=65109 us=65109000 id=1 phase=4 why=0 hold=30000 queued=1
+COMMIT seq=4 id=1 phase=4 why=0 t=65828 elapsed_us=707000
+HEART t=66009 us=66009000 hb=66 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=67009 us=67009000 hb=67 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=68009 us=68009000 hb=68 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=69009 us=69009000 hb=69 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=70009 us=70009000 hb=70 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=70086 lat_us=0 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=71009 us=71009000 hb=71 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=72009 us=72009000 hb=72 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=73009 us=73009000 hb=73 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=74009 us=74009000 hb=74 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=75009 us=75009000 hb=75 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=76009 us=76009000 hb=76 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=77009 us=77009000 hb=77 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=78009 us=78009000 hb=78 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=79009 us=79009000 hb=79 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=80009 us=80009000 hb=80 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=80074 lat_us=1000 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=81009 us=81009000 hb=81 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=82009 us=82009000 hb=82 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=83009 us=83009000 hb=83 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=84009 us=84009000 hb=84 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=85009 us=85009000 hb=85 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=86009 us=86009000 hb=86 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=87009 us=87009000 hb=87 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=88009 us=88009000 hb=88 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=89009 us=89009000 hb=89 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=90009 us=90009000 hb=90 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=90233 lat_us=0 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=91009 us=91009000 hb=91 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=92009 us=92009000 hb=92 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=93009 us=93009000 hb=93 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=94009 us=94009000 hb=94 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=95009 us=95009000 hb=95 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=96009 us=96009000 hb=96 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=97009 us=97009000 hb=97 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=98009 us=98009000 hb=98 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=99009 us=99009000 hb=99 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=100009 us=100009000 hb=100 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=100195 lat_us=0 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=101009 us=101009000 hb=101 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=102009 us=102009000 hb=102 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=103009 us=103009000 hb=103 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=104009 us=104009000 hb=104 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=105009 us=105009000 hb=105 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=106009 us=106009000 hb=106 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=107009 us=107009000 hb=107 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=108009 us=108009000 hb=108 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=109009 us=109009000 hb=109 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=110009 us=110009000 hb=110 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=110158 lat_us=0 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=111009 us=111009000 hb=111 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=112009 us=112009000 hb=112 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=113009 us=113009000 hb=113 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=114009 us=114009000 hb=114 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=115009 us=115009000 hb=115 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=116009 us=116009000 hb=116 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=117009 us=117009000 hb=117 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=118009 us=118009000 hb=118 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=119009 us=119009000 hb=119 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=120009 us=120009000 hb=120 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEAP total=512 free=496 min_free=480
+ACK cmd=status t=120125 lat_us=0 id=1 phase=4 why=0 j=4 sd=1 l=1 nv=1 av=1
+HEART t=121009 us=121009000 hb=121 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=122009 us=122009000 hb=122 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=123009 us=123009000 hb=123 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=124009 us=124009000 hb=124 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=125009 us=125009000 hb=125 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=126009 us=126009000 hb=126 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=127009 us=127009000 hb=127 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=128009 us=128009000 hb=128 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=129009 us=129009000 hb=129 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+HEART t=130009 us=130009000 hb=130 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=4 rx=0 err=0 rearm=0 w=0
+EV t=130100 us=130101000 id=5 phase=1 why=0 hold=0 queued=1
+ACK cmd=status t=130102 lat_us=2000 id=5 phase=1 why=0 j=4 sd=1 l=1 nv=1 av=1
+COMMIT seq=5 id=5 phase=1 why=0 t=130834 elapsed_us=710000
+ACK cmd=start id=5 seq=5
+HEART t=131009 us=131009000 hb=131 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=132009 us=132009000 hb=132 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=133009 us=133009000 hb=133 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=134009 us=134009000 hb=134 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=135009 us=135009000 hb=135 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=136009 us=136009000 hb=136 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=137009 us=137009000 hb=137 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+HEART t=138009 us=138009000 hb=138 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=5 rx=0 err=0 rearm=0 w=0
+EV t=138109 us=138109000 id=5 phase=2 why=0 hold=0 queued=1
+COMMIT seq=6 id=5 phase=2 why=0 t=138834 elapsed_us=713000
+HEART t=139009 us=139009000 hb=139 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=140009 us=140009000 hb=140 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=140054 lat_us=0 id=5 phase=2 why=0 j=6 sd=1 l=1 nv=1 av=1
+HEART t=141009 us=141009000 hb=141 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=142009 us=142009000 hb=142 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=143009 us=143009000 hb=143 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=144009 us=144009000 hb=144 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=145009 us=145009000 hb=145 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=146009 us=146009000 hb=146 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=147009 us=147009000 hb=147 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=148009 us=148009000 hb=148 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=149009 us=149009000 hb=149 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=150009 us=150009000 hb=150 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=150230 lat_us=0 id=5 phase=2 why=0 j=6 sd=1 l=1 nv=1 av=1
+HEART t=151009 us=151009000 hb=151 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=152009 us=152009000 hb=152 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=153009 us=153009000 hb=153 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=154009 us=154009000 hb=154 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=155009 us=155009000 hb=155 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=156009 us=156009000 hb=156 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=157009 us=157009000 hb=157 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=158009 us=158009000 hb=158 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=159009 us=159009000 hb=159 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=160009 us=160009000 hb=160 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=160205 lat_us=0 id=5 phase=2 why=0 j=6 sd=1 l=1 nv=1 av=1
+HEART t=161009 us=161009000 hb=161 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=162009 us=162009000 hb=162 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=163009 us=163009000 hb=163 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=164009 us=164009000 hb=164 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=165009 us=165009000 hb=165 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=166009 us=166009000 hb=166 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=167009 us=167009000 hb=167 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+HEART t=168009 us=168009000 hb=168 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=6 rx=0 err=0 rearm=0 w=0
+EV t=168109 us=168109000 id=5 phase=3 why=0 hold=30000 queued=1
+COMMIT seq=7 id=5 phase=3 why=0 t=168831 elapsed_us=710000
+HEART t=169009 us=169009000 hb=169 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=170009 us=170009000 hb=170 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=170172 lat_us=0 id=5 phase=3 why=0 j=7 sd=1 l=1 nv=1 av=1
+HEART t=171009 us=171009000 hb=171 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=172009 us=172009000 hb=172 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=173009 us=173009000 hb=173 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=174009 us=174009000 hb=174 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=175009 us=175009000 hb=175 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=176009 us=176009000 hb=176 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=177009 us=177009000 hb=177 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=178009 us=178009000 hb=178 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=179009 us=179009000 hb=179 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=180009 us=180009000 hb=180 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEAP total=512 free=496 min_free=480
+ACK cmd=status t=180130 lat_us=0 id=5 phase=3 why=0 j=7 sd=1 l=1 nv=1 av=1
+HEART t=181009 us=181009000 hb=181 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=182009 us=182009000 hb=182 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=183009 us=183009000 hb=183 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=184009 us=184009000 hb=184 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+HEART t=185009 us=185009000 hb=185 phase=3 why=0 n=600 nv=1 a=240 av=1 l=1 j=7 rx=0 err=0 rearm=0 w=0
+EV t=185109 us=185109000 id=5 phase=4 why=0 hold=30000 queued=1
+COMMIT seq=8 id=5 phase=4 why=0 t=185825 elapsed_us=704000
+HEART t=186009 us=186009000 hb=186 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=187009 us=187009000 hb=187 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=188009 us=188009000 hb=188 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=189009 us=189009000 hb=189 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=190009 us=190009000 hb=190 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=190073 lat_us=1000 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=191009 us=191009000 hb=191 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=192009 us=192009000 hb=192 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=193009 us=193009000 hb=193 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=194009 us=194009000 hb=194 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=195009 us=195009000 hb=195 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=196009 us=196009000 hb=196 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=197009 us=197009000 hb=197 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=198009 us=198009000 hb=198 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=199009 us=199009000 hb=199 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=200009 us=200009000 hb=200 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=200039 lat_us=1000 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=201009 us=201009000 hb=201 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=202009 us=202009000 hb=202 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=203009 us=203009000 hb=203 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=204009 us=204009000 hb=204 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=205009 us=205009000 hb=205 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=206009 us=206009000 hb=206 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=207009 us=207009000 hb=207 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=208009 us=208009000 hb=208 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=209009 us=209009000 hb=209 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=210009 us=210009000 hb=210 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=210223 lat_us=0 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=211009 us=211009000 hb=211 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=212009 us=212009000 hb=212 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=213009 us=213009000 hb=213 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=214009 us=214009000 hb=214 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=215009 us=215009000 hb=215 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=216009 us=216009000 hb=216 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=217009 us=217009000 hb=217 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=218009 us=218009000 hb=218 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=219009 us=219009000 hb=219 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=220009 us=220009000 hb=220 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=220173 lat_us=0 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=221009 us=221009000 hb=221 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=222009 us=222009000 hb=222 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=223009 us=223009000 hb=223 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=224009 us=224009000 hb=224 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=225009 us=225009000 hb=225 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=226009 us=226009000 hb=226 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=227009 us=227009000 hb=227 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=228009 us=228009000 hb=228 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=229009 us=229009000 hb=229 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=230009 us=230009000 hb=230 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=230123 lat_us=0 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=231009 us=231009000 hb=231 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=232009 us=232009000 hb=232 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=233009 us=233009000 hb=233 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=234009 us=234009000 hb=234 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=235009 us=235009000 hb=235 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=236009 us=236009000 hb=236 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=237009 us=237009000 hb=237 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=238009 us=238009000 hb=238 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=239009 us=239009000 hb=239 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=240009 us=240009000 hb=240 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEAP total=512 free=496 min_free=480
+ACK cmd=status t=240082 lat_us=0 id=5 phase=4 why=0 j=8 sd=1 l=1 nv=1 av=1
+HEART t=241009 us=241009000 hb=241 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=242009 us=242009000 hb=242 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=243009 us=243009000 hb=243 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=244009 us=244009000 hb=244 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=245009 us=245009000 hb=245 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=246009 us=246009000 hb=246 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=247009 us=247009000 hb=247 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=248009 us=248009000 hb=248 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=249009 us=249009000 hb=249 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+HEART t=250009 us=250009000 hb=250 phase=4 why=0 n=250 nv=1 a=240 av=1 l=1 j=8 rx=0 err=0 rearm=0 w=0
+EV t=250041 us=250041000 id=9 phase=1 why=0 hold=0 queued=1
+ACK cmd=status t=250042 lat_us=1000 id=9 phase=1 why=0 j=8 sd=1 l=1 nv=1 av=1
+COMMIT seq=9 id=9 phase=1 why=0 t=250789 elapsed_us=723000
+ACK cmd=start id=9 seq=9
+HEART t=251009 us=251009000 hb=251 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=252009 us=252009000 hb=252 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=253009 us=253009000 hb=253 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=254009 us=254009000 hb=254 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=255009 us=255009000 hb=255 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=256009 us=256009000 hb=256 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=257009 us=257009000 hb=257 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+HEART t=258009 us=258009000 hb=258 phase=1 why=0 n=250 nv=1 a=240 av=1 l=1 j=9 rx=0 err=0 rearm=0 w=0
+EV t=258109 us=258109000 id=9 phase=2 why=0 hold=0 queued=1
+COMMIT seq=10 id=9 phase=2 why=0 t=258831 elapsed_us=711000
+HEART t=259009 us=259009000 hb=259 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=260009 us=260009000 hb=260 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+ACK cmd=status t=260198 lat_us=0 id=9 phase=2 why=0 j=10 sd=1 l=1 nv=1 av=1
+HEART t=261009 us=261009000 hb=261 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=262009 us=262009000 hb=262 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=263009 us=263009000 hb=263 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=264009 us=264009000 hb=264 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=265009 us=265009000 hb=265 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=266009 us=266009000 hb=266 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=267009 us=267009000 hb=267 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=268009 us=268009000 hb=268 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=269009 us=269009000 hb=269 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0
+HEART t=270009 us=270009000 hb=270 phase=2 why=0 n=600 nv=1 a=240 av=1 l=1 j=10 rx=0 err=0 rearm=0 w=0

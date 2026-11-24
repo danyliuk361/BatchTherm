@@ -1,0 +1,12 @@
+{
+  "firmware.elf": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "firmware.hex": "9df7e2dcea3e3fe4f6e0a28c1e4508188617b673dff8a27229babd58d66caff6",
+  "firmware.bin": "516f23fc23c2d051221dbd6cadd50d099e60d1a204d4f1ce62c8619b0de43fb5",
+  "identity.json": "f98255c2cb8ad6177f7963db3b32e3120734013a23d5d6fc3a61158ed17b3047",
+  "diagram.json": "e3f5f45cab6ca317c5823ac14824d0080b3e797400722f837b5d21451d548845",
+  "wokwi.toml": "ac2812df33822465fae1bf6a3349249a64d4b6b03553c5bec701d86c11b0dc56",
+  "batch-fixture.c": "3784fe8bf48b4137928f7f4b2dcc97335bb9065dcb433aed4285eb5e4614cb00",
+  "batch-fixture.chip.json": "025fde397167aa20a1e03523e1d14dcb14b57225898f969154d3b45bd368b2a1",
+  "batch-fixture.chip.wasm": "64a8d91eb40e99a35cb8e4bfd5636b7671ad55ed8369e576b31cf3d142fb10b0",
+  "sd-before.img": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee"
+}

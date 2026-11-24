@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-24",
+  "board": "Nucleo-C031C6 48 MHz",
+  "host": "macOS 27.0.1 (26A434)",
+  "vscode": "1.146.0",
+  "wokwi": "4.1.0",
+  "test": "S2 fresh-process RTOS pilot",
+  "status": "environment-limited",
+  "measured_MCU_ms": 260000,
+  "start_MCU_ms": 10009,
+  "last_MCU_ms": 270009,
+  "uart": {
+    "heartbeat_count": 270,
+    "one_boot": true,
+    "uart_done": 2,
+    "uart_commits": 10,
+    "uart_status_ack": 25,
+    "mcu_fatal": 0
+  },
+  "failure_signature": "EXC_BREAKPOINT/SIGTRAP (Chrome_IOThread)",
+  "has_native_VCD": false,
+  "has_native_SD_writeback": false,
+  "hour_pair_verified": false,
+  "frozen_ELF_SHA256": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+  "evidence_SHA256": {
+    "host-crash-summary.json": "05a75cf89b992bb78166082bab11ea2f77e05e0c6a7e2c84f95e033a6517967e",
+    "host-receive.jsonl": "6f036fb24b5de64f5cf0faee27f5456c491cb15866fa1c141aef7aee95f379e3",
+    "input-hashes.json": "52ce094a96bc0391851228d9164ba2658025b8af8dc4674be4c00d0eb5c8ccdc",
+    "pilot.native.result.json": "c5e5609833dcce522dbe31a06e1f610fd76f04162077a66ca5f15305bd86da4a",
+    "tx-events.jsonl": "796eba6a45cc8b3304b99c0e334bc91a4995ce7589d63aa76d446a5a10402e2c",
+    "uart.log": "bedb5cd4f9eeaa18046a6ee891fe5dd185f201603bbb06c9bd6eaa09a078d7f3"
+  }
+}

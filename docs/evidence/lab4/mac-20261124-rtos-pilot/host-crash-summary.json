@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-24",
+  "variant": "FreeRTOS frozen ELF, fresh VS Code process/profile",
+  "board": "Nucleo-C031C6 48 MHz",
+  "host": "macOS 27.0.1 (26A434)",
+  "wokwi": "4.1.0",
+  "pid": 75216,
+  "process_start": "2026-11-24 15:25:10.4960 +0200",
+  "crash_time": "2026-11-24 15:31:58.2549 +0200",
+  "exception": {
+    "codes": "0x0000000000000001, 0x000000011e2ea7e4",
+    "rawCodes": [
+      1,
+      4801341412
+    ],
+    "type": "EXC_BREAKPOINT",
+    "signal": "SIGTRAP"
+  },
+  "termination": {
+    "flags": 0,
+    "code": 5,
+    "namespace": "SIGNAL",
+    "indicator": "Trace/BPT trap: 5",
+    "byProc": "exc handler",
+    "byPid": 75216
+  },
+  "faulting_thread": "Chrome_IOThread",
+  "crash_report_sha256": "f64c0cbc80040f056ad51c2dcb8037d8415e7b5e8bd5945b2985ed6d1db0d88f",
+  "measure_start_mcu_ms": 10009,
+  "last_mcu_ms": 270009,
+  "elapsed_mcu_ms": 260000,
+  "last_heart_receive_utc": "2026-11-24T13:31:04.349257+00:00",
+  "counts": {
+    "heartbeat_count": 270,
+    "one_boot": true,
+    "uart_done": 2,
+    "uart_commits": 10,
+    "uart_status_ack": 25,
+    "mcu_fatal": 0
+  },
+  "native_capture": false,
+  "sd_writeback": false,
+  "result": "environment-limited",
+  "pair_started": false
+}
