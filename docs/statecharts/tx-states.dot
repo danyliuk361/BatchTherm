@@ -1,0 +1,3 @@
+digraph G { graph [fontname="Helvetica",bgcolor="white",ranksep=.34,nodesep=.22,margin=0]; node [shape=box,style=rounded,fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=10,arrowsize=.65];
+rankdir=LR; tx_idle -> tx_busy [label="TEXT / start TX"];tx_busy -> tx_idle [label="TX_READY / release, recall"];tx_busy -> tx_busy [label="TEXT / defer"];
+}

@@ -1,0 +1,9 @@
+digraph G { graph [fontname="Helvetica",bgcolor="white",ranksep=.34,nodesep=.22,margin=0]; node [shape=box,style=rounded,fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=10,arrowsize=.65];
+rankdir=LR;
+subgraph cluster_air {label="air_online";air_idle;air_converting;air_fault;
+air_idle -> air_converting [label="PERIOD / BMP start"];
+air_idle -> air_fault [label="PERIOD / error"];air_fault -> air_converting [label="PERIOD / retry OK"];
+air_converting -> air_idle [label="FINISH / BMP_FRAME"];air_converting -> air_fault [label="FINISH / error"];
+air_fault -> air_fault [label="PERIOD / error"];air_converting -> air_idle [label="BAD_ADDR / GOOD_ADDR"];
+air_fault -> air_idle [label="BAD_ADDR / GOOD_ADDR"];}
+}

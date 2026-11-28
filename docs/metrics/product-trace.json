@@ -1,0 +1,85 @@
+{
+  "requested_window_us": [
+    36780000,
+    39780000
+  ],
+  "window_us": [
+    36780000,
+    39780000
+  ],
+  "capture_end_us": 60446385.8,
+  "last_mcu_marker_us": 60446366.3,
+  "covered_full_window": true,
+  "method": "native 1ns VCD; simultaneous TASK bit updates merged by time; instrumented IRQ body masks task residence; no HAL CPU counters",
+  "limitations": [
+    "IRQ marker excludes exception entry/return, wrapper prologue/epilogue and HAL_IncTick before marker. Task residence includes unmarked kernel/context/IRQ wrapper costs.",
+    "Baseline has no TASK/IRQ instrumentation: its task-0 residence is an unclassified whole interval, not lid CPU.",
+    "HAL-ms window bounds have up to 1ms quantisation; native timing samples have 1ns file units, not physical clock accuracy.",
+    "Window ends at last MCU TICK/ADC marker if requested interval is not covered; external fixture edges cannot establish MCU progress. Held levels after MCU stall are not CPU execution."
+  ],
+  "task_us": {
+    "0": 153600.975,
+    "1": 1923565.225,
+    "2": 408854.2,
+    "3": 17380.2,
+    "4": 85388.8,
+    "5": 137435.725,
+    "6": 0.0,
+    "7": 0.0
+  },
+  "irq_us": 273774.875,
+  "task_percent": {
+    "0": 5.1200325,
+    "1": 64.11884083333334,
+    "2": 13.628473333333334,
+    "3": 0.57934,
+    "4": 2.846293333333333,
+    "5": 4.581190833333333,
+    "6": 0.0,
+    "7": 0.0
+  },
+  "irq_percent": 9.125829166666668,
+  "width_us": {
+    "TICK": {
+      "n": 3000,
+      "min": 46.675,
+      "avg": 68.09718333333333,
+      "max": 256.05,
+      "p99": 219.3
+    },
+    "IRQ": {
+      "n": 5431,
+      "min": 15.525,
+      "avg": 50.40966212483889,
+      "max": 264.725,
+      "p99": 150.5
+    },
+    "ADC_MARK": {
+      "n": 30,
+      "min": 2748.0,
+      "avg": 2776.67,
+      "max": 2803.75,
+      "p99": 2803.75
+    }
+  },
+  "period_us": {
+    "TICK": {
+      "n": 2999,
+      "min": 881.2250000014901,
+      "avg": 999.9791597199066,
+      "max": 1118.7250000014901,
+      "p99": 1020.0
+    },
+    "ADC_MARK": {
+      "n": 29,
+      "min": 99943.0,
+      "avg": 99996.9827586207,
+      "max": 100052.75,
+      "p99": 100052.75
+    }
+  },
+  "bmp_group_gap_threshold_us": 80000,
+  "bmp_group_period_us": {
+    "n": 0
+  }
+}

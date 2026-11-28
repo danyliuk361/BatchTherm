@@ -1,0 +1,6 @@
+digraph G { graph [fontname="Helvetica",bgcolor="white",ranksep=.34,nodesep=.22,margin=0]; node [shape=box,style=rounded,fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=10,arrowsize=.65];
+rankdir=TB;
+subgraph cluster_control {label="control_run"; IDLE -> RAMP [label="start"]; RAMP -> SOAK [label="in band"]; SOAK -> RAMP [label="gap >250 ms or outside"]; SOAK -> COOL [label="hold reached"]; COOL -> DONE [label="sample ≤ cool"]; {rank=same;RAMP;SOAK;COOL;}
+RAMP -> INTERRUPTED [label="fault, abort, timeout"];SOAK -> INTERRUPTED [label="fault, abort"];COOL -> INTERRUPTED [label="fault, abort, timeout"]; DONE -> RAMP [label="start"];INTERRUPTED -> RAMP [label="start"];}
+
+}

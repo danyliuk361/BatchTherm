@@ -14,3 +14,7 @@ docs/evidence/lab4/** -text
 docs/evidence/lab4/**/*.hex binary
 docs/evidence/lab4/**/*.log binary
 docs/firmware/lab4/*.hex binary
+
+# Keep the measured Intel HEX and diagnostic logs byte-identical on Windows.
+docs/firmware/lab5/*.hex binary
+docs/evidence/lab5/*.log binary

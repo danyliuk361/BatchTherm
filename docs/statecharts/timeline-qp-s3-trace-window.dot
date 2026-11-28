@@ -1,0 +1,10 @@
+digraph events {
+rankdir=LR; nodesep=.1; ranksep=.20; node [shape=box,fontname="DejaVu Sans",fontsize=10,margin=".07,.05"]; edge [arrowsize=.65];
+n0 [label="Journal\n36996.015525 мс"];
+n1 [label="Lid\n36998.050075 мс"];
+n0->n1;
+n2 [label="Journal\n36998.346750 мс"];
+n1->n2;
+n3 [label="Lid\n37003.050825 мс"];
+n2->n3;
+}

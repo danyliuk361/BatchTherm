@@ -1,0 +1,289 @@
+[
+  {
+    "file": "metrics/qp-startup.uart.gz",
+    "uncompressed_sha256": "3ce0abb406f23ac5e5680498711340a6584bf0f0cf74c9a2903e0d8f93c7e8e2",
+    "artifact_sha256": "625b9348bb80e40416ed4974118a57481a4ec30de6355eebe8bf000e81d5984d",
+    "bytes_uncompressed": 3404,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-startup.vcd.gz",
+    "uncompressed_sha256": "e6f1ba371691760d785ca0c065918b877297128904f4c379554bd2d8ee028a9b",
+    "artifact_sha256": "f079b114abb6d7d9a6222d98687a38ba10be68e31947551c489d92a3d51439d2",
+    "bytes_uncompressed": 548579,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-S3.uart.gz",
+    "uncompressed_sha256": "e3a4f588d261b573dc13fa58cb929c7aff65a809f6c682712e282eef6caa0e72",
+    "artifact_sha256": "5a4f66f87e1f766bd8e6fb2543bd2be774315a2faa3c98bc6f1c23779f1c63ce",
+    "bytes_uncompressed": 31350,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "metrics/qp-uart-limit.uart.gz",
+    "uncompressed_sha256": "14b9de9d302a25f52449142257a5b3c5e6eb595256942cc21a7b217e2f1fe08e",
+    "artifact_sha256": "d19ae3e1b2b2c26969d18419104e22a850af3b9cae0f238b3afb633879b1c2b7",
+    "bytes_uncompressed": 37225,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-uart-limit.vcd.gz",
+    "uncompressed_sha256": "f9dd16148a3f673bb40a0919492a4374f538b4b790a96638e3297d62131c1eec",
+    "artifact_sha256": "1622b94b78f95d9daac72c97366871187ca9913ae38e44d00a25602d6bf23ed9",
+    "bytes_uncompressed": 2648973,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-fault.uart.gz",
+    "uncompressed_sha256": "587a345c66874316cc56c145879cffa2f42b7ac881b649eb228b8440bac01057",
+    "artifact_sha256": "e4ec04a7c618f0e2ea2fa9a4d7007e0807178faa294b00b5cbcad26cb9172ee6",
+    "bytes_uncompressed": 9730,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-fault.vcd.gz",
+    "uncompressed_sha256": "ab0c4794a6932963bc355b99fd633613f28452dc874be5f7aba6acab1623fdda",
+    "artifact_sha256": "aed4e37d07206f81c4a4de89bf7d9cbdffc3c6d5c3f49a45339c0632acd9dc9d",
+    "bytes_uncompressed": 937432,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/lab4-S1.uart.gz",
+    "uncompressed_sha256": "23de8e9fbbfe3b2deacfecc91be71fb776b20389b0e28ad12a32d95d13383526",
+    "artifact_sha256": "ada494a090705bba572151a538beadc7492053f4ecb764b43baa99601b9725b5",
+    "bytes_uncompressed": 10094,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/lab4-S1.vcd.gz",
+    "uncompressed_sha256": "f3dc57bd68c4b73837e5b87df8e4d8285a23e79da8cf7cf4ad00994f53e495d1",
+    "artifact_sha256": "8e25259a47e42303e4f7c6f403888ca5adaa839c8e8ecdace646095e109656f6",
+    "bytes_uncompressed": 9546266,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-current.uart.gz",
+    "uncompressed_sha256": "d80754b28605cd1a0b56ae40b9f8a1d2e9c6987699dd2dbc481a32cd9bb9dd51",
+    "artifact_sha256": "6ed45774f1b2c82a46478511220249ae88787dd0693cf7d65652494f5935c4a5",
+    "bytes_uncompressed": 8752,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-current.vcd.gz",
+    "uncompressed_sha256": "e2ccc8b589ed1affa4124646e9860adf5ac5d8a88625fc5e25050f3691c81df0",
+    "artifact_sha256": "470214fa4a027c5ddf7a351d76436ad8adead5bc82bbb9d3f7b60a9615325fbf",
+    "bytes_uncompressed": 20140,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-rehearsal.uart.gz",
+    "uncompressed_sha256": "cb3cb8efc53bcd7fa43b7868dfa347d008a3c3d54725f56d9bced6be62a1f6ed",
+    "artifact_sha256": "b522160c6a5d6d8e4e62107a3a0959370ae0aea5c5d7cd245c0197b3762d642e",
+    "bytes_uncompressed": 4842,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "metrics/qp-nosd.uart.gz",
+    "uncompressed_sha256": "f6dc1bb454550e3304720dcd477ea9792280b66cec14ba553bad8bd317e4417f",
+    "artifact_sha256": "364c75aa247dbf89e017b57e1c8c73d679a934d48035f9464d1663c8f0844588",
+    "bytes_uncompressed": 3354,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-nosd.vcd.gz",
+    "uncompressed_sha256": "dc793e95850cf8ed20d3ce81f0e4bedd6a41c2d3eba280d21f0501c8a98d156d",
+    "artifact_sha256": "9581bd89a54e06df5f4b7051fdd1c130ea00788c8e8267ce4b3037af7fba5214",
+    "bytes_uncompressed": 311055,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-scope.uart.gz",
+    "uncompressed_sha256": "3a6e834abb2125509ca2a6cc574f11a937dc769bb7bad71cb67726001b52e2db",
+    "artifact_sha256": "a69e468b32d9edf9dd1911514c32591c959a3b9d53e51fcec185b849d803e6c0",
+    "bytes_uncompressed": 7320,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-scope.vcd.gz",
+    "uncompressed_sha256": "2d92389393c7f50e3cf942e5f1ca29914d81aa0eb20bdf5b648680286bc95991",
+    "artifact_sha256": "3fa6cdb08ad526cb6c6a604fbb7ab660c37b954466a079e15a20c437df482eb9",
+    "bytes_uncompressed": 1732471,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-profile-cycle.uart.gz",
+    "uncompressed_sha256": "8344fd4e440ff70c2410cc2ed1828f8cbe5af05c58793cfdd43ae06645f2e061",
+    "artifact_sha256": "92516dacb98d14f8684d106a619fb883b525ce78f2a2a19cb9d83f501a0f9a6b",
+    "bytes_uncompressed": 5780,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "metrics/qp-s3-trace-window.uart.gz",
+    "uncompressed_sha256": "eaa023b2732d0769c33dd6db31a9956ad589de67e323d25b3a4ad2f35b6fc2ff",
+    "artifact_sha256": "f1a1c64d1457d2120bfb40c474ae7b29b6089852cd137f117da40c4bfbe0023b",
+    "bytes_uncompressed": 6394,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-s3-trace-window.vcd.gz",
+    "uncompressed_sha256": "e0c36ededbe4c70f3e3500e1f53b4e74b238558d6099ff9389de5a7c716187cd",
+    "artifact_sha256": "af851a9f36e592154b67cc27d8558aba82149ab83d8ca4e38641b2ca009706a4",
+    "bytes_uncompressed": 4684508,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-S1.uart.gz",
+    "uncompressed_sha256": "958932b2cc936fbfa31cc412c4deb6b225aaea262776f51d0f641a742a997b7e",
+    "artifact_sha256": "6489a47665102b1e9299e797258bd60a0ad365a4bd8c24e88bb240d8e50d9d98",
+    "bytes_uncompressed": 8758,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-S1.vcd.gz",
+    "uncompressed_sha256": "4b1f8043a3a1678ac93098574bc66085e103c0f5cafe6f635d79b4407179b0d6",
+    "artifact_sha256": "f4f9fe85181916cf7c2a577f70600a98f5fbf3f002fe58b48ee51661af65dcc9",
+    "bytes_uncompressed": 6352325,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-stack-guard.uart.gz",
+    "uncompressed_sha256": "66a38ec36ff1d20e2993d6951fa1e0fd3cb1d377c6e05e145df1925212e489e2",
+    "artifact_sha256": "aa35dcaadb4fc67b076523f6708d40c00844e4e59c925eb37d13f8128a58e61e",
+    "bytes_uncompressed": 220,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-stack-guard.vcd.gz",
+    "uncompressed_sha256": "9869f0d2a310c14f1c74b7c68cd99172fe02df2851af76d9fe08df1d15b90ee3",
+    "artifact_sha256": "a85cf31d510dec469778ee670ea1182e3d911108011fc3ad662e8926b33a1a33",
+    "bytes_uncompressed": 64161,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-tick200-scope.uart.gz",
+    "uncompressed_sha256": "a66e826061caa52342ce634e9ea535a3625c58753daea8040e9448695b9dce45",
+    "artifact_sha256": "1262966e8ec23bd5bf7c66900555c716fd22a10e644803400e3c3bd886b0ff33",
+    "bytes_uncompressed": 7214,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-tick200-scope.vcd.gz",
+    "uncompressed_sha256": "a0ebf1579a1da27ff8c859ef323d6730355ed5e52951b47ec715bb146815ac48",
+    "artifact_sha256": "29e128abb2ba09424f3ebc885b1d7752cf1e0e9769bd1fbe4bb89df68d8d5c21",
+    "bytes_uncompressed": 1272927,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/lab3-S1.uart.gz",
+    "uncompressed_sha256": "9c72b4a0ec4e162f7112a181b30d56b35e436973f63e52aa41f7bfed8440b926",
+    "artifact_sha256": "d45a450e256242d103127bdd2e4ff94b4e05be11a24315668f02ed314b6ffaf4",
+    "bytes_uncompressed": 7831,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/lab3-S1.vcd.gz",
+    "uncompressed_sha256": "c73a91263df1e430a2f6574c96458ce6cc0d6ddcbc6eb8098ad3a6ebc7800ebd",
+    "artifact_sha256": "c235f893dcf9a998ab2688dd0228c37ec3dce6fadbbb62b1bb02b0411a28b75d",
+    "bytes_uncompressed": 815703,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-s3-wire-window.uart.gz",
+    "uncompressed_sha256": "e70062bf8ea10dd4fe88f322d1cc513697f9d9d57b6d3e6050a00c7fdd6e8b87",
+    "artifact_sha256": "23ed4808af244b73cfb97ee94be63e77316b640cfa76950f5b046cc6d5ae7637",
+    "bytes_uncompressed": 12762,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-s3-wire-window.vcd.gz",
+    "uncompressed_sha256": "f02233e61d180cc208f0b8bafd93e7efa92014dd58737f95080680c14e6e56d5",
+    "artifact_sha256": "2d09fe90bca05d7d1ae0aee161e79c4b5e6e4b7aef64429f02c2f8ead7c44451",
+    "bytes_uncompressed": 1262976,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-lid-boundary.uart.gz",
+    "uncompressed_sha256": "ec137e55d1736b5b4f0dd7d91b1777a02a51fb0e513aacd5b58dcfadf50cc3c0",
+    "artifact_sha256": "4e9320f5bc35bf8c846aa28144bc066efdb5708a693ff10db5e63621eea942f7",
+    "bytes_uncompressed": 20297,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-lid-boundary.vcd.gz",
+    "uncompressed_sha256": "223ef9d7acad163345e65d8243121c2787502278248c08d54dc64f96db5747dd",
+    "artifact_sha256": "985f9250f4b29ef15a77f65d830f09a61ee7fc7a9cd605bef6b0b72d79cce07e",
+    "bytes_uncompressed": 1937888,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-cut-recovery.uart.gz",
+    "uncompressed_sha256": "c8d1d2da73706c8cb177c1c4ab69324386df34b56c738df225f7acc90f34ff8e",
+    "artifact_sha256": "bbe8d6c19fe8831a3c26fe3ff1c0f2aef9df10614d83dda239db21aeb136a4e7",
+    "bytes_uncompressed": 3764,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-cut-recovery.vcd.gz",
+    "uncompressed_sha256": "c288235e89d0548ec9b8b257712de580705e867eb5288b5b913c1b36f08e3683",
+    "artifact_sha256": "6b2db00f4ee90e0a40b1adccef455bbfbc5718c3f302bd6a24054dbd71acd872",
+    "bytes_uncompressed": 349529,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-cutcs.uart.gz",
+    "uncompressed_sha256": "bb38950ce5891d10212da89958d66ec1cdd7f83cd081822fce60129b3b02da00",
+    "artifact_sha256": "379d6eba76ebd5deb2644886f2c95611c2d316600a361005e061321d22276c33",
+    "bytes_uncompressed": 3726,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-cutcs.vcd.gz",
+    "uncompressed_sha256": "6a45a1a022cf9b79f069aa57d0dac6a01fc5be14c2938ac56171c07b4da96e4d",
+    "artifact_sha256": "026c7c73cfe16fcf181dfe28b52334f03f3f5e46b01bd8eb9c3838e9e903aea5",
+    "bytes_uncompressed": 742095,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-flood-record.uart.gz",
+    "uncompressed_sha256": "d85235cf89d96cf7fd91aee18ea06c6f95902fbd0537278b84d62636a1f0074e",
+    "artifact_sha256": "af54622e5c7b0f01054237d51d6b4373abd50411774f1bbba4a820c5284d15ef",
+    "bytes_uncompressed": 6976,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-flood-record.vcd.gz",
+    "uncompressed_sha256": "c66e4ef4303b1a8a2a8f1756061ec0fa7a02a9719e54e26ff7128e7cb3ba5887",
+    "artifact_sha256": "ecc9b63d9d77f24b20226f78260b784c1e87ae89065dfdbc4f1fa8df2a5c8fcb",
+    "bytes_uncompressed": 888995,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-gates.uart.gz",
+    "uncompressed_sha256": "7a78c183954bb1d3242bac0b1105363d918ff0b78495affd1420e9c4ddbf7978",
+    "artifact_sha256": "53b0f8148d226968fade4b3d8e31ea92a81a9b22e2391d30242d5aef41a15f1f",
+    "bytes_uncompressed": 3761,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-gates.vcd.gz",
+    "uncompressed_sha256": "a7cfdacd3e35e361cc8fe7b778518db01706c9381bebb34028c288d655097e67",
+    "artifact_sha256": "509139c0ddf5ac6c664bc388f0ddb7492790581734e85292ffbc5914a197c422",
+    "bytes_uncompressed": 358099,
+    "sector_table": null
+  },
+  {
+    "file": "metrics/qp-hold-journal.uart.gz",
+    "uncompressed_sha256": "7cba966f4766b8b50b830ae4dd7e1f899dbb3c32e59a3c8f796b4d5e799e7358",
+    "artifact_sha256": "df971747a9843f7ed06f466cf1c0e4647b7ad03c0a2446c752eea3b5ab4b68b2",
+    "bytes_uncompressed": 2987,
+    "sector_table": "records use journal version 1"
+  },
+  {
+    "file": "captures/qp-hold-journal.vcd.gz",
+    "uncompressed_sha256": "9bc08e993b7af7843ad67af17d3a89f0402e17df171cdeccc91f32e1f9444335",
+    "artifact_sha256": "9cfc013fca77e7a617615f0ee9c09859168ea5716c73b73466aaff08737cc2bc",
+    "bytes_uncompressed": 290350,
+    "sector_table": null
+  }
+]

@@ -1,0 +1,76 @@
+tests/rtos_port/pressure.c:1: warning: "_GNU_SOURCE" redefined
+    1 | #define _GNU_SOURCE
+      | 
+<command-line>: note: this is the location of the previous definition
+tests/rtos_port/pressure.c: In function 'vApplicationTickHook':
+tests/rtos_port/pressure.c:108:5: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  108 |     write(STDOUT_FILENO,msg,n); _Exit(0);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+tests/rtos_port/pressure.c: In function 'Q_onError':
+tests/rtos_port/pressure.c:117:3: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  117 |   write(STDOUT_FILENO,b,n); _Exit(42);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+tests/rtos_port/FreeRTOS_POSIX/port.c:55: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      | 
+In file included from /usr/include/aarch64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/limits.h:205,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/syslimits.h:7,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/limits.h:34,
+                 from tests/rtos_port/FreeRTOS_POSIX/portmacro.h:39,
+                 from tests/rtos_port/FreeRTOS_POSIX/port.c:52:
+/usr/include/features.h:409: note: this is the location of the previous definition
+  409 | # define __USE_GNU      1
+      | 
+mode=owner hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=4 alarm_max_ticks=4 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=mutex hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=4 alarm_max_ticks=4 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=owner-inv hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=3 alarm_max_ticks=15 alarm_rx=32 load=32 logger_q_peak=1 missed=0
+mode=mutex-inv hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=3 alarm_max_ticks=15 alarm_rx=32 load=32 logger_q_peak=1 missed=0
+mode=block-sd hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=7 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=block-bus hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=5 alarm_max_ticks=0 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=short hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=long hz=1000 ticks=2560 offers=32 replies=32 drops=0 wait_max_ticks=0 alarm_max_ticks=25 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=queue-soft hz=1000 ticks=100 offers=50 replies=0 drops=43 wait_max_ticks=0 alarm_max_ticks=20 alarm_rx=7 load=0 logger_q_peak=0 missed=0
+mode=queue-hard Q_onError=qf_port:630 ticks=20 offers=9
+mode=pool-soft hz=1000 ticks=100 offers=0 replies=0 drops=1 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=0 load=0 logger_q_peak=0 missed=0
+mode=pool-hard Q_onError=qf_port:720 ticks=20 offers=0
+mode=starve hz=1000 ticks=180 offers=3 replies=3 drops=0 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=0 load=221734 logger_q_peak=3 missed=0
+tests/rtos_port/pressure.c:1: warning: "_GNU_SOURCE" redefined
+    1 | #define _GNU_SOURCE
+      | 
+<command-line>: note: this is the location of the previous definition
+tests/rtos_port/pressure.c: In function 'vApplicationTickHook':
+tests/rtos_port/pressure.c:108:5: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  108 |     write(STDOUT_FILENO,msg,n); _Exit(0);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+tests/rtos_port/pressure.c: In function 'Q_onError':
+tests/rtos_port/pressure.c:117:3: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  117 |   write(STDOUT_FILENO,b,n); _Exit(42);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+tests/rtos_port/FreeRTOS_POSIX/port.c:55: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      | 
+In file included from /usr/include/aarch64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/limits.h:205,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/syslimits.h:7,
+                 from /usr/lib/gcc/aarch64-linux-gnu/13/include/limits.h:34,
+                 from tests/rtos_port/FreeRTOS_POSIX/portmacro.h:39,
+                 from tests/rtos_port/FreeRTOS_POSIX/port.c:52:
+/usr/include/features.h:409: note: this is the location of the previous definition
+  409 | # define __USE_GNU      1
+      | 
+mode=owner hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=1 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=mutex hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=1 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=owner-inv hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=2 alarm_max_ticks=5 alarm_rx=32 load=32 logger_q_peak=1 missed=0
+mode=mutex-inv hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=4 alarm_rx=32 load=32 logger_q_peak=1 missed=0
+mode=block-sd hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=2 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=block-bus hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=0 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=short hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=long hz=200 ticks=512 offers=32 replies=32 drops=0 wait_max_ticks=1 alarm_max_ticks=5 alarm_rx=32 load=0 logger_q_peak=1 missed=0
+mode=queue-soft hz=200 ticks=20 offers=50 replies=0 drops=43 wait_max_ticks=0 alarm_max_ticks=4 alarm_rx=7 load=0 logger_q_peak=0 missed=0
+mode=queue-hard Q_onError=qf_port:630 ticks=4 offers=9
+mode=pool-soft hz=200 ticks=20 offers=0 replies=0 drops=1 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=0 load=0 logger_q_peak=0 missed=0
+mode=pool-hard Q_onError=qf_port:720 ticks=4 offers=0
+mode=starve hz=200 ticks=36 offers=3 replies=3 drops=0 wait_max_ticks=0 alarm_max_ticks=0 alarm_rx=0 load=136159 logger_q_peak=3 missed=0

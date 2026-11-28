@@ -1,12 +1,11 @@
 [wokwi]
-version = 1
-firmware = "docs/firmware/lab4/firmware.hex"
-elf = "docs/firmware/lab4/firmware.elf"
-vcdFile = 'local/demo/recording.vcd'
-rfc2217ServerPort = 48464
-
+version=1
+firmware="docs/firmware/lab5/firmware.hex"
+elf="docs/firmware/lab5/firmware.elf"
+vcdFile="local/demo/recording.vcd"
+rfc2217ServerPort=49464
 [[sdcard]]
-part = 'storage'
-image = "sim/lab4-demo/sd-lab4-demo.img"
-size = '2M'
-writeback = true
+part="storage"
+image="sim/batch-demo.img"
+size="2M"
+writeback=true

@@ -1,0 +1,61 @@
+{
+  "AO_structs": {
+    "matched": {
+      "air": 244,
+      "console": 244,
+      "contact": 244,
+      "controller": 244,
+      "journal": 244
+    },
+    "bytes": 1220
+  },
+  "AO_queue_pointer_arrays": {
+    "matched": {
+      "lid_q": 16,
+      "air_q": 24,
+      "journal_q": 48,
+      "batch_q": 64,
+      "console_q": 64
+    },
+    "bytes": 216
+  },
+  "deferred_console_queue_array": {
+    "matched": {
+      "tx_slots": 20
+    },
+    "bytes": 20
+  },
+  "event_pool_backing": {
+    "matched": {
+      "lines": 368,
+      "records": 672,
+      "texts": 1632
+    },
+    "bytes": 2672
+  },
+  "task_stacks": {
+    "matched": {
+      "idle_stack": 256,
+      "contact_stack": 448,
+      "console_stack": 576,
+      "air_stack": 704,
+      "journal_stack": 864,
+      "control_stack": 976
+    },
+    "bytes": 3824
+  },
+  "SD_sector": {
+    "matched": {
+      "sector_buffer": 512
+    },
+    "bytes": 512
+  },
+  "pending_records": {
+    "matched": {
+      "queue": 320
+    },
+    "bytes": 320
+  },
+  "reserved_MSP": 1536,
+  "remaining_linked_RAM": 1920
+}

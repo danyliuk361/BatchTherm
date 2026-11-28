@@ -1,0 +1,8 @@
+digraph G { graph [fontname="Helvetica",bgcolor="white",ranksep=.34,nodesep=.22,margin=0]; node [shape=box,style=rounded,fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=10,arrowsize=.65];
+rankdir=TB;
+Lid -> Batch [label="LID_LEVEL"]; Ambient -> Batch [label="BMP_FRAME"];
+ISR [label="USART2 IRQ"]; ISR -> Batch [label="COMMAND"];
+Batch -> Journal [label="APPEND, EXPORT_REQ"]; Journal -> Batch [label="DURABLE, MEDIA"];
+Batch -> Ambient [label="BAD_ADDR, GOOD_ADDR"]; Batch -> Console [label="TEXT"]; Journal -> Console [label="TEXT"]; ISR -> Console [label="TX_READY"];
+
+}

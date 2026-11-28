@@ -1,0 +1,4 @@
+digraph G { graph [fontname="Helvetica",bgcolor="white",ranksep=.34,nodesep=.22,margin=0]; node [shape=box,style=rounded,fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=10,arrowsize=.65];
+rankdir=LR; subgraph cluster_media {label="media_common"; media_idle -> media_busy [label="APPEND / EXPORT_REQ"]; media_busy -> media_idle [label="SERVICE / empty"];media_busy -> media_busy [label="SERVICE / next block"]; }
+media_idle -> media_failed [label="APPEND / rejected"];media_busy -> media_failed [label="SERVICE or APPEND / error"];
+}

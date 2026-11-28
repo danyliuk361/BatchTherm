@@ -1,0 +1,76 @@
+{
+  "common_inputs": {
+    "diagram.json": "4c56188bf35a2666629f9e40db9fde41a1f35299419611d318dbcb1d3e723d10",
+    "sd-before.img": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+    "batch-fixture.chip.wasm": "75520c00fc422d3b60f6c032f0a763226bb1465ac019ae05597275ff6069530c",
+    "wokwi.toml": "72cdd0ae938a377f2b38907c8dd2bc5d7f64b935896b69956fd56d362ece7b15"
+  },
+  "runs": {
+    "lab3-S1": {
+      "elf": "91b42eea234e59243f39c5b5d0fd25c30985f1ef102d2bd078ce653006308403",
+      "window_us": 5114418,
+      "target_end_us": 65114418,
+      "last_adc_us": 66211813.875,
+      "covered": true,
+      "first_ms": 244,
+      "interval_ms": {
+        "n": 599,
+        "min": 57.17870000000298,
+        "avg": 99.998,
+        "max": 142.77514999999852,
+        "p99": 131.89225
+      },
+      "max_abs_jitter_ms": 42.82129999999702,
+      "miss": {
+        "miss_lid": 1812,
+        "miss_ntc": 0,
+        "miss_bmp": 0
+      },
+      "method": "GPIO rising-to-rising pairs fully within the 60,000,000 us window starting at embedded WINDOW.us. No extrapolation."
+    },
+    "lab4-S1": {
+      "elf": "01bcc6310f80abc3a9184b43ff7dffbb21440d3be394aa94c7be40208880f05f",
+      "window_us": 5095000,
+      "target_end_us": 65095000,
+      "last_adc_us": 66612499.825,
+      "covered": true,
+      "first_ms": 327,
+      "interval_ms": {
+        "n": 599,
+        "min": 99.9977250000015,
+        "avg": 99.998,
+        "max": 100.00817500000075,
+        "p99": 99.9980249999985
+      },
+      "max_abs_jitter_ms": 0.008175000000747445,
+      "miss": {
+        "miss_lid": 0,
+        "miss_ntc": 0,
+        "miss_bmp": 0
+      },
+      "method": "GPIO rising-to-rising pairs fully within the 60,000,000 us window starting at embedded WINDOW.us. No extrapolation."
+    },
+    "qp-S1": {
+      "elf": "73a50549ed40f06a4af3ec98d991393d949a633fe9803cfb0b7ecb8ef3a9dd3a",
+      "window_us": 5184000,
+      "target_end_us": 65184000,
+      "last_adc_us": 67370561.55,
+      "covered": true,
+      "first_ms": 267,
+      "interval_ms": {
+        "n": 599,
+        "min": 99.9424750000015,
+        "avg": 99.998,
+        "max": 100.05327499999851,
+        "p99": 100.05322500000149
+      },
+      "max_abs_jitter_ms": 0.05752499999850613,
+      "miss": {
+        "miss_lid": 0,
+        "miss_ntc": 0,
+        "miss_bmp": 0
+      },
+      "method": "GPIO rising-to-rising pairs fully within the 60,000,000 us window starting at embedded WINDOW.us. No extrapolation."
+    }
+  }
+}
