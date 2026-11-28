@@ -2,14 +2,8 @@
 #include "main.h"
 #include "sdcard.h"
 #include "sd_stream.h"
-#ifdef BT_RTOS
-#include "bt_rtos.h"
-#define STORAGE_LOCK() taskENTER_CRITICAL()
-#define STORAGE_UNLOCK() taskEXIT_CRITICAL()
-#else
 #define STORAGE_LOCK() ((void)0)
 #define STORAGE_UNLOCK() ((void)0)
-#endif
 static sd_card card;
 static uint8_t sector_buffer[512];
 static void pause_spi(void) {
@@ -41,7 +35,7 @@ static uint32_t now(void *ctx) {
   (void)ctx;
   return HAL_GetTick();
 }
-enum { QSIZE=12 };
+enum { QSIZE=8 };
 typedef enum { NONE, SCAN, APPEND, EXPORT } storage_operation;
 static sd_stream transfer_job;
 static journal_record queue[QSIZE], last;

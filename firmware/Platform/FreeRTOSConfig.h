@@ -25,7 +25,7 @@ uint32_t perf_us(void);
 #define configMINIMAL_STACK_SIZE 64
 #define configMAX_TASK_NAME_LEN 12
 #define configSUPPORT_STATIC_ALLOCATION 1
-#define configSUPPORT_DYNAMIC_ALLOCATION 1
+#define configSUPPORT_DYNAMIC_ALLOCATION 0
 #define configTOTAL_HEAP_SIZE BT_HEAP_BYTES
 #define configUSE_MUTEXES 1
 #define configUSE_RECURSIVE_MUTEXES 0
@@ -35,7 +35,7 @@ uint32_t perf_us(void);
 #define configUSE_EVENT_GROUPS 0
 #define configUSE_STREAM_BUFFERS 0
 #define configUSE_IDLE_HOOK 0
-#define configUSE_TICK_HOOK 0
+#define configUSE_TICK_HOOK 1
 #define configUSE_TICKLESS_IDLE 0
 #define configCHECK_FOR_STACK_OVERFLOW BT_STACK_CHECK
 #define configUSE_MALLOC_FAILED_HOOK 1

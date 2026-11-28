@@ -181,7 +181,8 @@ void USART2_IRQHandler(void){
 #ifdef BT_RTOS
   if (bt_kernel_running()) bt_irq_enter();
 #endif
-  HAL_UART_IRQHandler(&huart2);
+  extern void recorder_uart_irq(void);
+  recorder_uart_irq();
 #ifdef BT_RTOS
   if (bt_kernel_running()) bt_irq_exit();
 #endif

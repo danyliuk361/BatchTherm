@@ -36,7 +36,7 @@ BUILD_DIR = build
 ######################################
 # C sources
 C_SOURCES =  \
-Platform/board.c \
+Platform/thermal_bsp.c Platform/measure.c App/recorder.c \
 Platform/lab3_io.c \
 App/batch.c \
 Devices/sd_stream.c \
@@ -69,10 +69,9 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
 
 ifeq ($(RTOS),1)
-C_SOURCES += Platform/bt_rtos.c Platform/bt_bench.c \
+C_SOURCES += Platform/recorder_port.c $(filter-out %/qf_actq.c,$(wildcard Middlewares/qpc/src/qf/*.c)) Middlewares/qpc/ports/freertos/qf_port.c \
  Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
- Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c \
- Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+ Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c
 endif
 
 # ASM sources
@@ -137,7 +136,7 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 ifeq ($(RTOS),1)
-C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+C_INCLUDES += -IMiddlewares/qpc/ports/freertos -IMiddlewares/qpc/include -IMiddlewares/qpc/src -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
 C_DEFS += -DBT_RTOS=1 -DBT_TICK_HZ=$(BT_TICK_HZ) -DBT_DIAG=$(BT_DIAG) -DBT_HEAP_BYTES=$(BT_HEAP_BYTES) -DBT_STACK_CHECK=$(BT_STACK_CHECK)
 OPT += -flto
 endif

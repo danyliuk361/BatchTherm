@@ -1,4 +1,4 @@
-BUILD_ID ?= $(shell git rev-parse --short HEAD)
+BUILD_ID ?= batchtherm-ao5
 IMAGE ?= batchtherm-build:lab3
 BUILD_DIR ?= build
 RTOS ?= 1
@@ -15,7 +15,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all BUILD_ID="$(BUILD_ID)" BUILD_DIR="$(BUILD_DIR)" RTOS=$(RTOS) BT_TICK_HZ=$(BT_TICK_HZ) BT_DIAG=$(BT_DIAG) BT_HEAP_BYTES=$(BT_HEAP_BYTES) BT_STACK_CHECK=$(BT_STACK_CHECK)
+		make -j4 -C firmware all BUILD_ID="$(BUILD_ID)" BUILD_DIR="$(BUILD_DIR)" RTOS=$(RTOS) BT_TICK_HZ=$(BT_TICK_HZ) BT_DIAG=$(BT_DIAG) BT_HEAP_BYTES=$(BT_HEAP_BYTES) BT_STACK_CHECK=$(BT_STACK_CHECK)
 
 clean:
 	$(MAKE) -C firmware clean
