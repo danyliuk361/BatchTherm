@@ -1,0 +1,20 @@
+{
+  "status": "environment-limited",
+  "journal_native_verified": false,
+  "native_vcd": false,
+  "input_hashes_verified": true,
+  "heart_count": 305,
+  "first": 1009,
+  "last": 305009,
+  "measurement_elapsed_ms": 295000,
+  "contiguous_HEART": true,
+  "BOOT": 1,
+  "FATAL": 0,
+  "DONE_UART": 3,
+  "COMMIT_UART": 11,
+  "STATUS_ACK": 29,
+  "hearts_with_rx_error_or_drop": 0,
+  "launcher_terminal": false,
+  "SD_active_sha256_equals_initial": true,
+  "cause": "Unknown; launcher and collector terminal artifacts were absent when collected. Windows tasks were Ready on retrieval."
+}

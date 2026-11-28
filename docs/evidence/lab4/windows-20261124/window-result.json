@@ -1,0 +1,63 @@
+{
+  "host": "Windows, Wokwi 4.1.0, privacy=true, Nucleo-C031C6 48 MHz",
+  "time_window": "2026-11-24 about 19:47–19:56 Europe/Kyiv",
+  "old_attempt_03": {
+    "readout": "attempt-03-validated-prefix.json",
+    "raw": "attempt-03-pilot",
+    "elapsed_ms": 295000,
+    "scope": "Continuous UART prefix only. The final validation artifact, VCD and confirmed SD writes are absent. The cause of interruption remains unknown."
+  },
+  "short_S3": {
+    "scope": "Separate sequential Windows probes. Same fixture, empty initial SD, startup command sequence and collector host-time UART pacing. Target 120000 MCU ms plus 2000 ms margin.",
+    "matching_input_sha256": {
+      "batch-fixture.c": "a42b79a61d1a11da54e2721b0a288d157399956141ea45b89b5acfe9c9fca5cf",
+      "batch-fixture.chip.wasm": "99eb65afad8e89af797f0661254b1b52374204ecf8a3ee57a36c5ebbb5f66d1d",
+      "batch-fixture.chip.json": "6204b40b8f0401213d0589b277f5d7d1848327904657f48961308e93b3979199",
+      "diagram.json": "4b5478dc566077e4286ea59a4d3a9128cb3884f54621912bee8c4ec08e0a34da",
+      "sd-before.img": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee"
+    },
+    "RTOS": {
+      "verification": "rtos-s3-final/verification.json",
+      "last_ADC_transition_ms": 10413.671425,
+      "last_UART_TX_transition_ms": 10401.78955,
+      "first_status_at_RX_ms": 10492.181275,
+      "wire_status": 946,
+      "wire_status_ACK": 0,
+      "last_HEART_ms": 10009,
+      "measurement_elapsed_ms": 0,
+      "finding": "ADC and TX transitions ceased before the first captured status command at RX. The UART RX waveform continued. Cause of product or simulator stall is undetermined."
+    },
+    "super_loop": {
+      "verification": "lab3-s3-final/verification.json",
+      "measurement_elapsed_ms": 122010,
+      "wire_status": 1091,
+      "wire_status_ACK": 1091,
+      "status_ACK_completion_us": {
+        "n": 1091,
+        "min": 8061.95,
+        "avg": 11090.845,
+        "max": 41819.425,
+        "p99": 39193.025
+      },
+      "independent_valid_SD_records": 1
+    },
+    "limitations": [
+      "The initial export contained zero records in both runs, so neither exercised sustained export load.",
+      "No physical LID_RAW transition after startup was observed even in the surviving baseline. Lid timing and full S3 remain unverified.",
+      "The command pump is paced by host time. Effective command rates in MCU time differ after a loss of progress.",
+      "No hour-long S2 was started in this window."
+    ]
+  },
+  "transfer": {
+    "sha256_and_size_verified_files": 21,
+    "evidence": "remote-checks.tsv",
+    "local_raw_unchanged": true
+  },
+  "cleanup": {
+    "ended": true,
+    "owned_listeners": 0,
+    "owned_processes": 0,
+    "scheduled_tasks": "Ready, no active execution",
+    "evidence": "remote-checks.tsv"
+  }
+}
