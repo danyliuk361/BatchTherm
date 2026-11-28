@@ -14,3 +14,10 @@ gcc -std=c11 -Wall -Wextra -Werror -Ifirmware/App -Ifirmware/Devices tests/test_
 ./tests/build/batch
 gcc -std=c11 -Wall -Wextra -Werror -Ifirmware/Platform tests/test_timer_extend.c -o tests/build/timer_extend
 ./tests/build/timer_extend
+
+sh tools/test_recorder.sh
+
+sh tools/test_reset.sh
+
+cc -std=c11 -Wall -Wextra -Werror -Ifirmware/Middlewares/FreeRTOS/include tests/rtos_port/stack_guard.c -o tests/build/stack-guard
+tests/build/stack-guard
